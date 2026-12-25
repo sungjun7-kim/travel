@@ -1,0 +1,1598 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스페인 가족 여행 계획</title>
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --text:#2a2622; --muted:#6f675f; --line:#e6dfd4;
+  --accent:#c8442b; --accent-soft:#fbe9e4; --gold:#b9852a; --gold-soft:#fbf1da;
+  --green:#2f7d5b; --green-soft:#e3f2ea; --blue:#2c5d8f; --blue-soft:#e4eef8;
+  --warn:#a35a00; --warn-soft:#fff0d9;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#16130f; --card:#201c17; --text:#f0ebe3; --muted:#a79f94; --line:#363029;
+    --accent:#ee7358; --accent-soft:#3a1f19; --gold:#e0b25a; --gold-soft:#372c15;
+    --green:#5fc496; --green-soft:#17301f; --blue:#7db3ea; --blue-soft:#172636;
+    --warn:#f0b05a; --warn-soft:#38280f;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+  line-height:1.65;font-size:16px}
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(135deg,#c8442b,#e0902f);color:#fff;padding:44px 0 36px}
+header.hero h1{margin:0 0 6px;font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
+header.hero p{margin:4px 0;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:99px;font-size:14px}
+nav{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 16px}
+nav a{white-space:nowrap;padding:6px 12px;border-radius:8px;color:var(--text);font-size:14px;border:none}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+section{margin:36px 0}
+h2{font-size:24px;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--accent)}
+h3{font-size:18px;margin:22px 0 8px}
+.note{background:var(--gold-soft);border-left:4px solid var(--gold);padding:12px 16px;border-radius:8px;margin:12px 0;font-size:15px}
+.warn{background:var(--warn-soft);border-left:4px solid var(--warn)}
+.ok{background:var(--green-soft);border-left:4px solid var(--green)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.day-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:0 0 4px}
+.day-head .date{background:var(--accent);color:#fff;border-radius:8px;padding:2px 10px;font-weight:700;font-size:15px}
+.day-head .city{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 10px}
+.day-head h3{margin:0}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--accent-soft);color:var(--accent);font-size:13.5px;white-space:nowrap}
+tr.rest td{background:var(--green-soft)}
+td.t{white-space:nowrap;font-weight:600;color:var(--muted);width:1%}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;margin-left:4px;vertical-align:middle}
+.tag.rest{background:var(--green-soft);color:var(--green);border:1px solid var(--green)}
+.tag.unk{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.tag.now{background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent)}
+ul{padding-left:20px;margin:8px 0}
+li{margin:3px 0}
+.src{font-size:13.5px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.total td{font-weight:700;background:var(--gold-soft)}
+footer{margin:40px 0;color:var(--muted);font-size:13.5px;text-align:center}
+@media print{nav,header.hero .chips{display:none}body{background:#fff}.card{box-shadow:none;break-inside:avoid}}
+
+html{scroll-padding-top:104px}body{word-break:keep-all;overflow-wrap:anywhere}
+nav .wrap+.wrap{padding-top:0}nav .wrap+.wrap a{padding:3px 10px;color:var(--muted);font-size:13px}
+main>.note{margin-top:16px}.note p,.note ol{margin:0}.tag{margin-left:0;white-space:nowrap}td:first-child{word-break:keep-all;overflow-wrap:normal}td{overflow-wrap:break-word}.card{scroll-margin-top:104px}
+td:first-child[rowspan]{font-weight:600;white-space:nowrap}tr.rest td.t{color:var(--green)}
+.why{display:block;margin-top:4px;font-size:13.5px;font-weight:400;color:var(--muted)}.why b{color:var(--accent,#c8432b);font-size:12.5px;margin-right:2px}.why b~b{color:var(--text);font-size:inherit;margin:0}.won{white-space:nowrap;color:var(--muted);font-size:.92em;font-weight:400}.grid2 .card{margin:0}th,td{min-width:62px}
+tr.hasmap td{border-bottom:0;padding-bottom:4px}tr.mapr td{padding-top:0}
+.mm{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:2px 0 6px;color:var(--text)}
+.lh{font-size:13px;color:var(--muted)}.ln{display:inline-block;background:var(--c);color:var(--f);font-weight:700;border-radius:5px;padding:0 8px;margin-right:2px}
+.mm ol{list-style:none;display:flex;margin:10px 0 2px;padding:0}
+.mm li{flex:1 1 0;min-width:0;margin:0;position:relative;padding:18px 3px 0;text-align:center;font-size:11.5px;line-height:1.3;color:var(--muted);overflow-wrap:normal}
+.mm li:before{content:"";position:absolute;top:5px;left:0;right:0;height:4px;background:var(--c)}
+.mm li:first-child:before{left:50%}.mm li:last-child:before{right:50%}
+.mm li:after{content:"";position:absolute;top:2px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--card);border:2px solid var(--c)}
+.mm li.e{color:var(--text);font-size:12.5px}.mm li.e:after{width:14px;height:14px;margin-left:-7px;top:0;background:var(--c)}
+.mm li b,.mm li i{display:block;font-style:normal;font-weight:400}.mm li.e b{font-weight:700}
+.xf{font-size:13px;font-weight:700;margin:6px 0}.mn{font-size:13px;margin-top:6px;color:var(--muted)}
+.card.wide{grid-column:1/-1}
+@media print{.mm li:before,.mm li:after,.ln{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+@media(max-width:700px){.mm ol{display:block;margin:8px 0 2px}.mm li{display:block;text-align:left;padding:2px 0 4px 24px;font-size:13px}.mm li.e{font-size:14px}
+.mm li:before,.mm li:first-child:before,.mm li:last-child:before{left:7px;right:auto;width:4px;top:0;bottom:0;height:auto}.mm li:first-child:before{top:10px}.mm li:last-child:before{bottom:auto;height:10px}
+.mm li:after{left:9px;top:6px}.mm li.e:after{top:4px}.mm li b,.mm li i{display:inline}.mm li i:before{content:" ("}.mm li i:after{content:")"}}
+@media(max-width:600px){.card{padding:14px 12px}th,td{padding:7px 7px}table{font-size:14px}}
+@media print{.tablewrap{overflow:visible}.card{break-inside:auto}tr,.grid2 .card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>🇪🇸 스페인 가족 여행 계획</h1>
+<p>(2026-12-28 – 2027-01-05)</p>
+<p>4인 가족(53세 아버지, 48세 어머니, 20대 아들 2명) · 바르셀로나(Barcelona) 4박 + 마드리드(Madrid) 4박 · 조사일 2026-12-25</p>
+<div class="chips"><span class="chip">🍅 토마토 빼기</span><span class="chip">🏨 산츠역(Barcelona Sants) 근처</span><span class="chip">🏨 Hotel Villa Real</span><span class="chip">💶 300만원</span></div>
+</div></header>
+<nav><div class="wrap"><a href="#check">확인사항</a><a href="#schedule">일정표</a><a href="#booking">예약</a><a href="#food">식당</a><a href="#snack">추천 간식</a><a href="#budget">예산</a><a href="#risk">리스크</a><a href="#limit">조사 한계</a></div><div class="wrap"><a href="#d12-28">12/28</a><a href="#d12-29">12/29</a><a href="#d12-30">12/30</a><a href="#d12-31">12/31</a><a href="#d1-1">1/1</a><a href="#d1-2">1/2</a><a href="#d1-3">1/3</a><a href="#d1-4">1/4</a><a href="#d1-5">1/5</a></div></nav>
+<div class="wrap"><div class="note" style="margin-top:16px"><p>표시 방법: <strong>미확인</strong>은 웹에서 확인하지 못한 항목이고, <strong>추정</strong>은 제가 지리와 일반적인 속도로 어림한 값입니다. 정보 대부분은 공식 사이트가 아닌 안내 사이트나 저장된 사본에서 읽었으니, 결제나 방문 직전에 공식 사이트에서 한 번 더 확인하세요.</p></div></div>
+<main class="wrap"><section id="check"><h2>0. 출발 전에 꼭 볼 것</h2><div class="note warn"><ol>
+<li><strong>1/5 공항은 16:15에 출발하세요.</strong> 18:00에 동방박사 행렬이 카스테야나 대로(Paseo de la Castellana)에서 시벨레스 광장(Plaza de Cibeles)까지 지나가고 도로가 통제됩니다. 호텔이 시벨레스 광장 근처라 늦으면 택시가 막힙니다. 통제 시작 시각은 미확인입니다. <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/en/three-kings-parade-madrid/">행렬</a> · <a rel="noopener" target="_blank" href="https://www.madrid24horas.com/madrid/cabalgata-reyes-volvera-recorrer-castellana-cibeles-5-enero-2027/20261112135005108539.html">경로</a></li>
+<li><strong>귀국편은 21:25 출발로 보고 짰습니다.</strong> 파일에 21:45와 21:25가 함께 있는데, 운항 정보 두 곳이 KE914편 21:25, 1터미널(T1)로 나옵니다. 인천 도착은 1/6 18:15입니다. 항공권으로 확인하세요. <a rel="noopener" target="_blank" href="https://info.flightmapper.net/flight/Korean_Air_KE_914">스케줄</a> · <a rel="noopener" target="_blank" href="https://whatflytime.com/flight-status/ke914/">터미널</a></li>
+<li><strong>바르셀로나 도착은 18:25로 보고 짰습니다.</strong> 파일에는 17:00이지만 TW407편 공시 시각은 18:25이고, 최근 실제 도착은 17:23–18:07이었습니다. 터미널은 T2입니다. <a rel="noopener" target="_blank" href="https://whatflytime.com/flight-status/tw407/">출처</a></li>
+<li><strong>축구는 1/3(일) 16:15, 산티아고 베르나베우(Santiago Bernabéu) 경기장입니다.</strong> 날짜와 장소는 라리가 공식 페이지에서, 시각은 현지 언론에서 확인했습니다. 라리가 페이지 사본에는 시각이 비어 있었습니다. <a rel="noopener" target="_blank" href="https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-real-madrid-getafe-cf-18">라리가</a> · <a rel="noopener" target="_blank" href="https://www.madridnorte24horas.com/juegos/real-madrid-abre-2027-casa-getafe-derbi-madrileno/20261222085637133680.html">현지 언론</a></li>
+<li><strong>축구장 앞 지하철역은 닫혀 있습니다.</strong> L10 산티아고 베르나베우역(Santiago Bernabéu)은 공사로 열차가 서지 않고, 쿠스코(Cuzco)–누에보스 미니스테리오스(Nuevos Ministerios) 구간은 1/11까지 운행하지 않습니다. 누에보스 미니스테리오스역에서 내려 15분 걸으세요. <a rel="noopener" target="_blank" href="https://www.estrelladigital.es/espana/madrid/metro-reabrira-linea-10-entre-cuzco-nuevos-ministerios-11-enero/20261216064549455221.html">공사</a> · <a rel="noopener" target="_blank" href="https://www.crtm.es/comunicacion/actualidad-del-servicio/avisos/avisos-metro/">공지</a> · <a rel="noopener" target="_blank" href="https://cholismo-lab.com/en/columns/santiago-bernabeu-transport-guide">걷는 길</a></li>
+<li><strong>12/31 저녁 식당은 오늘 예약하세요.</strong> 후보와 연락처는 3장에 있습니다.</li>
+<li><strong>1/2 투어는 톨레도(Toledo)+세고비아(Segovia)로 보았습니다.</strong> 파일 한 곳에 "세비아"로 적혀 있지만 방문지가 모두 세고비아와 톨레도입니다.</li>
+<li><strong>입국 심사가 길 수 있습니다.</strong> 유럽 출입국 시스템(EES)이 전면 시행 중입니다. ETIAS는 아직 시행 전이라 신청할 필요가 없습니다. <a rel="noopener" target="_blank" href="https://schengentraveler.com/etias-launch-date/">출처</a></li>
+</ol></div><h3>예약한 투어 확인 결과</h3><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>투어</th>
+<th>확인한 내용</th>
+<th>바우처에서 볼 것</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12/29 가우디 (NOL)</td>
+<td>9시 GEOX 집결로 똑같은 상품은 <strong>찾지 못했습니다</strong>. GEOX 매장은 다른 투어 안내에 파세이그 데 그라시아 거리(Passeig de Gràcia) 54, 맥도날드 옆으로 나옵니다. <a rel="noopener" target="_blank" href="https://www.stubbyplanner.com/guide/detail.asp?serial=741">출처</a></td>
+<td>끝나는 장소, 이동 교통비, 구엘공원(Park Güell)·까사 비센스(Casa Vicens) 입장료</td>
+</tr>
+<tr>
+<td>비슷한 NOL 상품</td>
+<td><a rel="noopener" target="_blank" href="https://travel.interpark.com/tna/products/0e63a64b-9ef4-452a-8a86-edf33669ddd9">상품 A</a>와 <a rel="noopener" target="_blank" href="https://travel.interpark.com/tna/products/0301fcb2-c1e7-4e9e-802a-26d54aaa9f78">상품 B</a> 모두 <strong>사그라다 파밀리아(Sagrada Família) 입장권은 직접 예매</strong>하는 조건입니다.</td>
+<td>예약한 상품도 같은지</td>
+</tr>
+<tr>
+<td>12/30 몬세라트(Montserrat)+시체스(Sitges) (NOL)</td>
+<td>똑같은 상품은 <strong>찾지 못했습니다</strong>. 시간과 집결지는 보내 주신 파일을 따랐습니다.</td>
+<td>검은 성모상·합창단 예약 방법, 점심 포함 여부</td>
+</tr>
+<tr>
+<td>1/2 톨레도(Toledo)+세고비아(Segovia) (마이리얼트립)</td>
+<td>마이리얼트립 페이지는 자동 접근이 막혀 있습니다. 대신 집결지, 시각, 코스가 같은 투어의 블로거 후기를 찾았습니다. 세고비아를 먼저 가고, 점심은 수도교가 보이는 식당의 새끼돼지 요리입니다. <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/segovia-toledo-madrid-day-trip">후기</a></td>
+<td>점심값과 입장료 포함 여부</td>
+</tr>
+</tbody></table></div></section><section id="schedule"><h2>1. 날짜별 일정표</h2><div class="note"><p>도보와 이동 시간은 추정입니다. 유로 옆의 원화는 1€ = 1,450원으로 계산했습니다. 바르셀로나 숙소는 파일의 "산츠호텔"을 산츠역(Barcelona Sants) 근처로 보고 짰습니다. ☕는 부모님 휴식 시간입니다.</p></div><div class="note"><p>노선도는 <strong>● 타는 역·내리는 역, ○ 지나가는 역</strong>입니다. 역 안에서는 "방면"에 적힌 종점 이름을 따라가세요. 갈아타는 구간은 <strong>지나는 역이 가장 적은 길</strong>로 골랐습니다. 베르다게르 환승 통로는 <a rel="noopener" target="_blank" href="https://beteve.cat/mobilitat/reobre-estacio-verdaguer-l4-metro-obres/">공사 완료 기사</a>로 확인했습니다. 역 순서는 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Barcelona_Metro_line_3">L3</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Barcelona_Metro_line_4">L4</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Barcelona_Metro_line_5">L5</a>, <a rel="noopener" target="_blank" href="https://www.barcelona.com/es/transporte/aeropuerto-barcelona-bcn/tren">기차</a> (바르셀로나), <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Line_1_(Madrid_Metro)">L1</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Line_2_(Madrid_Metro)">L2</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Line_3_(Madrid_Metro)">L3</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Line_8_(Madrid_Metro)">L8</a>, <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Line_10_(Madrid_Metro)">L10</a> (마드리드)에서 확인했습니다.</p></div><div id="d12-28" class="card"><div class="day-head"><span class="date">12/28 (월)</span><h3>바르셀로나(Barcelona) 도착</h3><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="t">11:30</td>
+<td>인천 1터미널 출발 (TW407)</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">18:25</td>
+<td>바르셀로나 T2 도착, 입국 심사와 짐 찾기</td>
+<td></td>
+</tr>
+<tr class="hasmap">
+<td class="t">19:45</td>
+<td>산츠역(Barcelona Sants)으로 이동</td>
+<td><strong>R2 Nord 기차, 약 19분</strong>, 30분 간격. 4인은 T-familiar로 탑승 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/ca/blog/com-anar-a-l-aeroport-des-de-barcelona-preus">요금</a></td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#5f7d1c;--f:#fff"><div class="lh"><span class="ln">R2 Nord</span> 기차 · 마사네트 마사네스(Maçanet-Massanes) 등 시내 방면 · 3개 역</div><ol><li class="e"><b>공항 T2</b><i>Aeroport T2</i></li><li><b>엘프라트</b><i>El Prat de Llobregat</i></li><li><b>벨비체</b><i>Bellvitge</i></li><li class="e"><b>산츠</b><i>Barcelona Sants</i></li></ol></div><div class="mn">공항역에서 매시 08분, 38분 출발</div></div></td></tr>
+<tr class="rest">
+<td class="t">20:15</td>
+<td>숙소 체크인 ☕ 30분</td>
+<td>산츠역(Barcelona Sants)에서 도보</td>
+</tr>
+<tr>
+<td class="t">21:00</td>
+<td>숙소 근처 타파스 저녁</td>
+<td>도보 5–10분</td>
+</tr>
+<tr>
+<td class="t">22:30</td>
+<td>귀가, 취침</td>
+<td></td>
+</tr>
+</tbody></table></div><p class="src">짐이 많거나 늦게 도착하면 택시를 타세요. 공항 출발 최저 요금이 21€<span class="won">(30,450원)</span>이고, 10km 기준 낮 약 21€<span class="won">(30,450원)</span>, 밤 약 24€<span class="won">(34,800원)</span>입니다. <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/ca/blog/com-anar-a-l-aeroport-des-de-barcelona-preus">출처</a></p></div><div id="d12-29" class="card"><div class="day-head"><span class="date">12/29 (화)</span><h3>가우디 투어, 사그라다 파밀리아(Sagrada Família) 내부</h3><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr class="hasmap">
+<td class="t">08:15</td>
+<td>숙소 출발</td>
+<td>지하철 L3 산츠역(Sants Estació) → 파세이그 데 그라시아역(Passeig de Gràcia), 약 15분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 트리니타트 노바(Trinitat Nova) 방면 · 8개 역</div><ol><li class="e"><b>산츠</b><i>Sants Estació</i></li><li><b>타라고나</b><i>Tarragona</i></li><li><b>에스파냐</b><i>Espanya</i></li><li><b>포블레 섹</b><i>Poble Sec</i></li><li><b>파랄렐</b><i>Paral·lel</i></li><li><b>드라사네스</b><i>Drassanes</i></li><li><b>리세우</b><i>Liceu</i></li><li><b>카탈루냐</b><i>Catalunya</i></li><li class="e"><b>파세이그 데 그라시아</b><i>Passeig de Gràcia</i></li></ol></div></div></td></tr>
+<tr>
+<td class="t">08:50</td>
+<td>GEOX 매장 앞 집결</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">09:00–14:00</td>
+<td>가우디 투어 (예약 완료)<br><span class="why"><b>관광 목적</b> 가우디의 초기작부터 말년 대표작까지 해설과 함께 보며 건축이 어떻게 달라졌는지 이해하기. 아래 순서는 실제 투어 순서와 다를 수 있고, 내부 입장 여부는 <span class="tag unk">미확인</span><br>• <b>까사 바트요(Casa Batlló)</b>: 뼈 모양 기둥과 용의 등 같은 지붕, 색색의 타일 외벽 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Casa_Batll%C3%B3">출처</a><br>• <b>까사 밀라(Casa Milà)</b>: 채석장이라는 별명이 붙은 거친 돌 외벽 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Casa_Mil%C3%A0">출처</a><br>• <b>까사 비센스(Casa Vicens)</b>: 가우디의 첫 주요 작품에서 타일과 동양풍 장식 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Casa_Vicens">출처</a><br>• <b>구엘공원(Park Güell)</b>: 도마뱀 모자이크와 구불구불한 타일 벤치, 시내와 바다 전망 즐기기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Park_G%C3%BCell">출처</a><br>• <b>사그라다 파밀리아(Sagrada Família)</b>: 외관의 조각과 탑을 해설로 듣고, 오후 내부 관람 준비하기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia">출처</a></span></td>
+<td>투어 이동</td>
+</tr>
+<tr>
+<td class="t">14:20</td>
+<td>점심</td>
+<td>투어가 끝난 곳에서 지하철 또는 택시 15–20분</td>
+</tr>
+<tr class="rest">
+<td class="t">15:30</td>
+<td>☕ 카페 휴식 30분</td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">16:00–17:30</td>
+<td><strong>사그라다 파밀리아(Sagrada Família) 내부</strong> (겨울 평일 9–18시) <a rel="noopener" target="_blank" href="https://www.catalunyainfo.com/en/guides/sagrada-familia-park-guell-casa-batllo-tickets/">출처</a><br><span class="why"><b>관광 목적</b> 나무처럼 갈라지는 기둥과 스테인드글라스 빛 감상. 1882년에 시작해 2026년 172.5m 예수 탑까지 세운 가우디의 대표작 직접 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr class="rest hasmap">
+<td class="t">17:45–19:30</td>
+<td>☕ 숙소 휴식</td>
+<td>지하철 L5 사그라다 파밀리아역(Sagrada Família) → 산츠역(Sants Estació) 직통, 약 15분</td>
+</tr><tr class="rest mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#0072b5;--f:#fff"><div class="lh"><span class="ln">L5</span> 파랑 · 코르네야 센트레(Cornellà Centre) 방면 · 5개 역</div><ol><li class="e"><b>사그라다 파밀리아</b><i>Sagrada Família</i></li><li><b>베르다게르</b><i>Verdaguer</i></li><li><b>디아고날</b><i>Diagonal</i></li><li><b>오스피탈 클리닉</b><i>Hospital Clínic</i></li><li><b>엔텐사</b><i>Entença</i></li><li class="e"><b>산츠</b><i>Sants Estació</i></li></ol></div></div></td></tr>
+<tr class="hasmap">
+<td class="t">20:00</td>
+<td>저녁 (꿀대구 타파스)</td>
+<td>지하철 L3, 약 15분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 트리니타트 노바(Trinitat Nova) 방면 · 8개 역</div><ol><li class="e"><b>산츠</b><i>Sants Estació</i></li><li><b>타라고나</b><i>Tarragona</i></li><li><b>에스파냐</b><i>Espanya</i></li><li><b>포블레 섹</b><i>Poble Sec</i></li><li><b>파랄렐</b><i>Paral·lel</i></li><li><b>드라사네스</b><i>Drassanes</i></li><li><b>리세우</b><i>Liceu</i></li><li><b>카탈루냐</b><i>Catalunya</i></li><li class="e"><b>파세이그 데 그라시아</b><i>Passeig de Gràcia</i></li></ol></div><div class="mn">돌아올 때는 같은 노선 반대 방향, 소나 우니베르시타리아(Zona Universitària) 방면</div></div></td></tr>
+<tr>
+<td class="t">21:30</td>
+<td>까사 바트요(Casa Batlló)와 까사 밀라(Casa Milà) 외관 야경, 젤라토<br><span class="why"><b>관광 목적</b> 가우디의 두 집을 밤 조명으로 다시 보며 낮과 비교하기. 까사 바트요는 용의 등 같은 지붕과 뼈 모양 기둥, 까사 밀라는 채석장처럼 거친 돌 외벽이 볼거리 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Casa_Batll%C3%B3">출처</a> · <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Casa_Mil%C3%A0">출처</a></span></td>
+<td>도보 10분</td>
+</tr>
+</tbody></table></div><p class="src">오후 늦은 햇빛이 서쪽 스테인드글라스로 들어오는 시간이라 16시 입장을 권합니다. 투어에 내부 입장이 이미 포함되어 있으면, 이 시간에 산 파우 병원(Recinte Modernista de Sant Pau) (겨울 9:30–17:00, 18€<span class="won">(26,100원)</span>)을 먼저 가세요. <a rel="noopener" target="_blank" href="https://www.catalunyainfo.com/en/guides/sagrada-familia-park-guell-casa-batllo-tickets/">출처</a></p></div><div id="d12-30" class="card"><div class="day-head"><span class="date">12/30 (수)</span><h3>몬세라트(Montserrat) + 시체스(Sitges) 투어</h3><span class="city">몬세라트(Montserrat) · 시체스(Sitges)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr class="hasmap">
+<td class="t">07:20</td>
+<td>숙소 출발</td>
+<td>지하철 L3 산츠역(Sants Estació) → 에스파냐역(Espanya), 약 5분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 트리니타트 노바(Trinitat Nova) 방면 · 2개 역</div><ol><li class="e"><b>산츠</b><i>Sants Estació</i></li><li><b>타라고나</b><i>Tarragona</i></li><li class="e"><b>에스파냐</b><i>Espanya</i></li></ol></div></div></td></tr>
+<tr>
+<td class="t">07:40</td>
+<td>에스파냐 광장(Plaça d'Espanya) 집결 (약속 07:50). 탑(Torres Venecianes)을 마주 보고 <strong>왼쪽 탑</strong></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">08:00–18:00</td>
+<td>몬세라트 수도원(Monestir de Montserrat) → (선택) 검은 성모상·합창단 → 시체스(Sitges)<br><span class="why"><b>관광 목적</b> 몬세라트는 톱니 모양 바위산 풍경과 카탈루냐 수호성인인 검은 성모상, 시체스는 지중해 바닷가 마을 산책 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Santa_Maria_de_Montserrat_Abbey">출처</a> · <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Sitges">출처</a></span></td>
+<td>투어 차량</td>
+</tr>
+<tr>
+<td class="t">13:30쯤</td>
+<td>시체스(Sitges) 점심 (자유식일 때)</td>
+<td>도보</td>
+</tr>
+<tr class="rest">
+<td class="t">18:15</td>
+<td>아레나스 쇼핑몰(Arenas de Barcelona) 옥상에서 광장 야경 ☕<br><span class="why"><b>관광 목적</b> 옛 투우장을 고친 쇼핑몰의 무료 전망대에서 에스파냐 광장과 국립 궁전 쪽 야경을 한눈에 보기 <a rel="noopener" target="_blank" href="https://aviewoncities.com/barcelona/arenas-de-barcelona">출처</a></span></td>
+<td>광장 바로 앞</td>
+</tr>
+<tr>
+<td class="t">19:00</td>
+<td>저녁</td>
+<td>도보 5–10분</td>
+</tr>
+<tr class="hasmap">
+<td class="t">20:30</td>
+<td>귀가, 휴식</td>
+<td>지하철 또는 도보 약 20분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 소나 우니베르시타리아(Zona Universitària) 방면 · 2개 역</div><ol><li class="e"><b>에스파냐</b><i>Espanya</i></li><li><b>타라고나</b><i>Tarragona</i></li><li class="e"><b>산츠</b><i>Sants Estació</i></li></ol></div></div></td></tr>
+</tbody></table></div><p class="src">소년합창단은 평소 월–금 13:00에 노래하고, 공연만 보는 입장권은 온라인 12€<span class="won">(17,400원)</span>입니다. <strong>연말 공연 여부는 미확인</strong>입니다. escolania.cat 월별 일정을 확인하세요. <a rel="noopener" target="_blank" href="https://ultimatemontserratguide.com/montserrat-boys-choir/">출처</a> 산 위는 춥고 바람이 불어 겉옷이 필요합니다.</p></div><div id="d12-31" class="card"><div class="day-head"><span class="date">12/31 (목)</span><h3>고딕지구(Barri Gòtic), 바르셀로네타 해변(Platja de la Barceloneta), 송년의 밤</h3><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr class="hasmap">
+<td class="t">09:30</td>
+<td>숙소 출발 (늦은 시작)</td>
+<td>지하철 L3 산츠역(Sants Estació) → 리세우역(Liceu), 약 12분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 트리니타트 노바(Trinitat Nova) 방면 · 6개 역</div><ol><li class="e"><b>산츠</b><i>Sants Estació</i></li><li><b>타라고나</b><i>Tarragona</i></li><li><b>에스파냐</b><i>Espanya</i></li><li><b>포블레 섹</b><i>Poble Sec</i></li><li><b>파랄렐</b><i>Paral·lel</i></li><li><b>드라사네스</b><i>Drassanes</i></li><li class="e"><b>리세우</b><i>Liceu</i></li></ol></div></div></td></tr>
+<tr>
+<td class="t">10:00</td>
+<td>보케리아 시장(Mercat de la Boqueria) (08:00–20:30) <a rel="noopener" target="_blank" href="https://barna.news/barcelona-christmas-new-year-opening-hours/">출처</a> · <strong>포도 48알 사기</strong><br><span class="why"><b>관광 목적</b> 바르셀로나의 대표 시장에서 과일과 하몽을 맛보며 현지 먹거리 구경하기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/La_Boqueria">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">11:00</td>
+<td>고딕지구(Barri Gòtic), 바르셀로나 대성당(Catedral de Barcelona) 외관, 산 펠립 네리 광장(Plaça de Sant Felip Neri)<br><span class="why"><b>관광 목적</b> 로마와 중세 성벽이 남은 구시가지 골목 걷기. 산 펠립 네리 광장에서는 1938년 폭격 자국이 남은 성당 벽을 보며 내전의 역사 돌아보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Gothic_Quarter,_Barcelona">출처</a> · <a rel="noopener" target="_blank" href="https://www.barcelonaturisme.com/wv3/en/page/1247/placa-sant-felip-neri.html">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr class="rest">
+<td class="t">12:15</td>
+<td>☕ 페트리촐 거리(Carrer de Petritxol)에서 핫초코<br><span class="why"><b>관광 목적</b> 폭 3m 골목에 오래된 초콜릿 가게가 모인 거리에서 겨울 핫초코 즐기기 <a rel="noopener" target="_blank" href="https://irbarcelona.org/barcelona-streets/carrer-petritxol/">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">13:15</td>
+<td>점심</td>
+<td>도보 5–15분</td>
+</tr>
+<tr>
+<td class="t">14:45</td>
+<td>보른 지구(El Born), 호프만 크루아상<br><span class="why"><b>관광 목적</b> 공방과 카페가 많은 옛 동네 골목 구경과 간식 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/El_Born">출처</a></span></td>
+<td>도보 10분</td>
+</tr>
+<tr>
+<td class="t">15:30</td>
+<td>바르셀로네타 해변(Platja de la Barceloneta)으로 걷기</td>
+<td>도보 15–20분 <a rel="noopener" target="_blank" href="https://www.nomadotravel.app/en/attractions/barceloneta-beach">출처</a></td>
+</tr>
+<tr class="rest">
+<td class="t">15:50–16:50</td>
+<td><strong>바르셀로네타 해변(Platja de la Barceloneta) 산책</strong>, 바다가 보이는 카페에서 ☕<br><span class="why"><b>관광 목적</b> 지중해를 보며 쉬기. 오전 내내 구시가지를 걸은 뒤 자정 행사 전에 여유를 갖는 시간</span></td>
+<td>도보</td>
+</tr>
+<tr class="hasmap">
+<td class="t">16:50</td>
+<td>숙소로 이동, 가는 길에 1/1 아침거리 사기</td>
+<td>바르셀로네타역(Barceloneta)까지 도보 5–7분 <a rel="noopener" target="_blank" href="https://www.nomadotravel.app/en/attractions/barceloneta-beach">출처</a> → 지하철 L4 → 베르다게르역(Verdaguer)에서 L5 환승 → 산츠역(Sants Estació). 모두 약 40분 (추정)</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#f5b800;--f:#222"><div class="lh"><span class="ln">L4</span> 노랑 · 트리니타트 노바(Trinitat Nova) 방면 · 5개 역</div><ol><li class="e"><b>바르셀로네타</b><i>Barceloneta</i></li><li><b>자우메 프리메</b><i>Jaume I</i></li><li><b>우르키나오나</b><i>Urquinaona</i></li><li><b>파세이그 데 그라시아</b><i>Passeig de Gràcia</i></li><li><b>지로나</b><i>Girona</i></li><li class="e"><b>베르다게르</b><i>Verdaguer</i></li></ol></div><div class="xf">↓ 환승</div><div class="lg" style="--c:#0072b5;--f:#fff"><div class="lh"><span class="ln">L5</span> 파랑 · 코르네야 센트레(Cornellà Centre) 방면 · 4개 역</div><ol><li class="e"><b>베르다게르</b><i>Verdaguer</i></li><li><b>디아고날</b><i>Diagonal</i></li><li><b>오스피탈 클리닉</b><i>Hospital Clínic</i></li><li><b>엔텐사</b><i>Entença</i></li><li class="e"><b>산츠</b><i>Sants Estació</i></li></ol></div><div class="mn">파세이그 데 그라시아역(Passeig de Gràcia)에서 L3로 갈아타는 길보다 2개 역 짧습니다. 베르다게르역 환승 통로는 2026년 8월 말 다시 열렸고 계단이 경사로로 바뀌었습니다</div></div></td></tr>
+<tr class="rest">
+<td class="t">17:30–19:30</td>
+<td>☕ <strong>숙소에서 휴식</strong> · 짐 싸기</td>
+<td></td>
+</tr>
+<tr class="hasmap">
+<td class="t">20:15</td>
+<td>송년 저녁</td>
+<td>지하철 L3, 약 20분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 트리니타트 노바(Trinitat Nova) 방면 · 6개 역</div><ol><li class="e"><b>산츠</b><i>Sants Estació</i></li><li><b>타라고나</b><i>Tarragona</i></li><li><b>에스파냐</b><i>Espanya</i></li><li><b>포블레 섹</b><i>Poble Sec</i></li><li><b>파랄렐</b><i>Paral·lel</i></li><li><b>드라사네스</b><i>Drassanes</i></li><li class="e"><b>리세우</b><i>Liceu</i></li></ol></div><div class="mn">고딕지구(Barri Gòtic) 식당 기준</div></div></td></tr>
+<tr class="hasmap">
+<td class="t">22:45</td>
+<td>에스파냐 광장(Plaça d'Espanya)으로 이동</td>
+<td>지하철 L3, 약 10분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 소나 우니베르시타리아(Zona Universitària) 방면 · 4개 역</div><ol><li class="e"><b>리세우</b><i>Liceu</i></li><li><b>드라사네스</b><i>Drassanes</i></li><li><b>파랄렐</b><i>Paral·lel</i></li><li><b>포블레 섹</b><i>Poble Sec</i></li><li class="e"><b>에스파냐</b><i>Espanya</i></li></ol></div><div class="mn">고딕지구(Barri Gòtic) 식당 기준</div></div></td></tr>
+<tr>
+<td class="t">23:50–00:10</td>
+<td><strong>마리아 크리스티나 거리(Avinguda de la Reina Maria Cristina) 불꽃·드론 쇼</strong> (무료, 예약 없음) <a rel="noopener" target="_blank" href="https://beteve.cat/agenda/espectacle-cap-any-maria-cristina-barcelona/">시간</a> · <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/barcelona-new-years-eve">안내</a><br><span class="why"><b>관광 목적</b> 바르셀로나의 공식 새해맞이 행사를 가족이 함께 즐기기</span></td>
+<td></td>
+</tr>
+<tr class="hasmap">
+<td class="t">00:30</td>
+<td>귀가</td>
+<td>지하철이 밤새 운행. 도보 약 20분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#2a9d3f;--f:#fff"><div class="lh"><span class="ln">L3</span> 초록 · 소나 우니베르시타리아(Zona Universitària) 방면 · 2개 역</div><ol><li class="e"><b>에스파냐</b><i>Espanya</i></li><li><b>타라고나</b><i>Tarragona</i></li><li class="e"><b>산츠</b><i>Sants Estació</i></li></ol></div></div></td></tr>
+</tbody></table></div><ul>
+<li><strong>해변:</strong> 겨울 바닷바람이 차니 겉옷을 챙기세요. 해는 17:30쯤 집니다(계산값). 해변 산책로는 소매치기가 잦은 곳입니다. <a rel="noopener" target="_blank" href="https://www.nomadotravel.app/en/attractions/barceloneta-beach">출처</a> 비가 오거나 바람이 세거나 부모님이 피곤하시면 해변을 빼고 15:30에 보른 지구(El Born)에서 바로 숙소로 가세요. 자우메 프리메역(Jaume I)에서 타면 갈아타는 곳은 같습니다. 해변 카페 값은 예산표에 없습니다.</li>
+<li><strong>12알의 포도:</strong> 자정 종이 12번 울릴 때 한 번에 한 알씩 먹으면 새해 운이 좋다고 합니다. 종 직전에 짧은 예비 종소리가 먼저 나오니, 그때 먹기 시작하면 안 됩니다. 씨 없는 작은 포도가 편합니다.</li>
+<li>인파가 많아 소매치기가 늘어납니다. 휴대폰과 지갑은 안주머니에 넣으세요. <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/barcelona-new-years-eve">출처</a></li>
+<li>부모님이 피곤하시면 식당에서 자정을 맞거나, 숙소에서 현지 방송(betevé, 22:30 시작)으로 보셔도 됩니다. <a rel="noopener" target="_blank" href="https://beteve.cat/agenda/espectacle-cap-any-maria-cristina-barcelona/">출처</a></li>
+<li>피카소 미술관(Museu Picasso)은 이날 14시까지, 산타 카테리나 시장(Mercat de Santa Caterina)은 18시까지입니다. <a rel="noopener" target="_blank" href="https://barna.news/barcelona-christmas-new-year-opening-hours/">출처</a></li>
+</ul></div><div id="d1-1" class="card"><div class="day-head"><span class="date">1/1 (금)</span><h3>AVE로 마드리드(Madrid) 이동</h3><span class="city">바르셀로나(Barcelona) → 마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="t">08:30</td>
+<td>기상, 전날 산 빵과 과일로 아침</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">09:30</td>
+<td>산츠역(Barcelona Sants) 도착, 짐 검사(X-ray) <a rel="noopener" target="_blank" href="https://www.seat61.com/trains-and-routes/barcelona-to-madrid-by-train.htm">출처</a></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">10:08</td>
+<td>AVE 출발</td>
+<td>약 3시간 17분</td>
+</tr>
+<tr>
+<td class="t">13:25</td>
+<td>마드리드 아토차역(Puerta de Atocha) 도착</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">13:50</td>
+<td>Hotel Villa Real에 짐 맡기기</td>
+<td>택시 약 10분</td>
+</tr>
+<tr>
+<td class="t">14:20</td>
+<td>점심 (1/1 영업 식당을 14:20 이후로 예약)</td>
+<td>도보 5–10분</td>
+</tr>
+<tr class="rest">
+<td class="t">15:45–17:00</td>
+<td>☕ 체크인, 낮잠</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">17:00</td>
+<td>레티로 공원(Parque del Retiro) 산책<br><span class="why"><b>관광 목적</b> 옛 왕실 정원이자 유네스코 세계유산인 공원에서 큰 연못을 보며 이동한 날의 피로 풀기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Buen_Retiro_Park">출처</a></span></td>
+<td>도보 약 15분</td>
+</tr>
+<tr>
+<td class="t">18:15</td>
+<td>시벨레스 광장(Plaza de Cibeles) → 그란비아(Gran Vía) → 솔 광장(Puerta del Sol) → 마요르 광장(Plaza Mayor) 조명 (18시 점등) <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/luces-navidad-madrid/">출처</a><br><span class="why"><b>관광 목적</b> 마드리드 중심 광장들을 걸으며 도시와 친해지고 연말 조명 보기. 솔 광장은 스페인 도로의 기점(0km 표지)과 곰 동상, 마요르 광장은 1619년에 완성된 광장이 볼거리 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Puerta_del_Sol">출처</a> · <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Plaza_Mayor,_Madrid">출처</a></span></td>
+<td>도보 약 30분</td>
+</tr>
+<tr>
+<td class="t">19:45</td>
+<td>저녁</td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">21:00</td>
+<td>산 히네스(San Ginés) 추로스 (24시간, 연중무휴) <a rel="noopener" target="_blank" href="https://www.ifema.es/visita-madrid/gastronomia/ruta-ano-nuevo-churrerias-centro-madrid">출처</a></td>
+<td>도보 5분</td>
+</tr>
+<tr>
+<td class="t">22:00</td>
+<td>귀가. 다음 날 아침 투어</td>
+<td>도보 15분</td>
+</tr>
+</tbody></table></div><div class="note warn"><p><strong>이날 휴관:</strong> <a rel="noopener" target="_blank" href="https://www.esmadrid.com/informacion-turistica/museo-del-prado">프라도(Museo del Prado)</a>, <a rel="noopener" target="_blank" href="https://tickets.patrimonionacional.es/en/tickets/palacio-real-de-madrid?city=MAD">왕궁(Palacio Real)</a>, <a rel="noopener" target="_blank" href="https://museoreinasofia.es/en/visit/opening-times/">레이나 소피아(Museo Reina Sofía)</a>, <a rel="noopener" target="_blank" href="https://www.museothyssen.org/en/visit/fees">티센(Museo Thyssen-Bornemisza)</a>, <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/templo-de-debod/">데보드 신전(Templo de Debod) 내부</a>. 그래서 야외 위주로 짰습니다.</p></div></div><div id="d1-2" class="card"><div class="day-head"><span class="date">1/2 (토)</span><h3>세고비아(Segovia) + 톨레도(Toledo) 투어</h3><span class="city">세고비아(Segovia) · 톨레도(Toledo)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="t">08:00</td>
+<td>호텔 출발</td>
+<td>택시 약 10분</td>
+</tr>
+<tr>
+<td class="t">08:20</td>
+<td>왕궁(Palacio Real) 앞 지하 주차장 집결 (약속 08:30)</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">오전</td>
+<td>세고비아(Segovia): 알카사르(Alcázar), 대성당(Catedral), 수도교(Acueducto)<br><span class="why"><b>관광 목적</b> 접착제 없이 화강암을 쌓은 로마 시대 수도교와, 절벽 위의 성 알카사르 보기. 도시와 수도교가 유네스코 세계유산 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Segovia">출처</a></span></td>
+<td>투어 차량</td>
+</tr>
+<tr>
+<td class="t">점심</td>
+<td>수도교 근처 새끼돼지 요리</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">오후</td>
+<td>톨레도(Toledo): 대성당(Catedral), 마사판, 유대인 지구(Judería), 전망대(Mirador)<br><span class="why"><b>관광 목적</b> 기독교, 유대교, 이슬람 문화가 함께 남은 옛 도시 걷기. 고딕 대성당과 화가 엘 그레코가 살던 도시 풍경이 볼거리 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Toledo,_Spain">출처</a></span></td>
+<td>투어 차량</td>
+</tr>
+<tr class="rest">
+<td class="t">이동 중</td>
+<td>☕ 차 안 휴식</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">20:30</td>
+<td>마드리드 복귀</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">20:50</td>
+<td>왕궁(Palacio Real)과 산 미겔 시장(Mercado de San Miguel) 주변에서 가벼운 저녁<br><span class="why"><b>관광 목적</b> 왕궁 외관 야경을 보고, 1916년에 지은 철골 유리 시장에서 여러 타파스 맛보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Mercado_de_San_Miguel">출처</a></span></td>
+<td>도보 10분</td>
+</tr>
+<tr>
+<td class="t">22:15</td>
+<td>귀가</td>
+<td>택시 약 10분</td>
+</tr>
+</tbody></table></div><p class="src">돌길과 언덕이 많은 날입니다. 쿠션 있는 신발이 좋습니다.</p></div><div id="d1-3" class="card"><div class="day-head"><span class="date">1/3 (일)</span><h3>왕궁(Palacio Real), 레알 마드리드 vs 헤타페, 크리스마스 마켓(Mercado Navideño)</h3><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr class="hasmap">
+<td class="t">09:30</td>
+<td>호텔 출발</td>
+<td>지하철 L2 세비야역(Sevilla) → 오페라역(Ópera), 약 15분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#cc1f1f;--f:#fff"><div class="lh"><span class="ln">L2</span> 빨강 · 콰트로 카미노스(Cuatro Caminos) 방면 · 2개 역</div><ol><li class="e"><b>세비야</b><i>Sevilla</i></li><li><b>솔</b><i>Sol</i></li><li class="e"><b>오페라</b><i>Ópera</i></li></ol></div></div></td></tr>
+<tr>
+<td class="t">10:00–11:30</td>
+<td><strong>마드리드 왕궁(Palacio Real)</strong> (일요일 10–16시) <a rel="noopener" target="_blank" href="https://tickets.patrimonionacional.es/en/tickets/palacio-real-de-madrid?city=MAD">출처</a><br><span class="why"><b>관광 목적</b> 방이 3,418개인 서유럽 최대 궁전에서 왕실 문화 보기. 왕좌의 방, 스트라디바리우스 악기, 왕실 무기고가 볼거리 (공개 구역은 때마다 다름) <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid">출처</a></span></td>
+<td>도보 5분</td>
+</tr>
+<tr class="rest">
+<td class="t">11:30</td>
+<td>알무데나 대성당(Catedral de la Almudena) 외관, 오리엔테 광장(Plaza de Oriente) ☕<br><span class="why"><b>관광 목적</b> 왕궁과 마주 보는 대성당과 광장을 한 번에 보고 사진 찍기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Almudena_Cathedral">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">12:15</td>
+<td>점심: 마요르 광장(Plaza Mayor) 오징어 샌드위치</td>
+<td>도보 10분</td>
+</tr>
+<tr class="rest">
+<td class="t">13:15–14:15</td>
+<td>☕ 호텔 휴식, <strong>큰 가방 두고 나오기</strong></td>
+<td>도보 15분</td>
+</tr>
+<tr class="hasmap">
+<td class="t">14:30</td>
+<td>네 분이 함께 경기장으로 이동</td>
+<td>솔역(Sol)까지 도보 약 10분 → 근교열차 세르카니아스(Cercanías) C3·C4로 누에보스 미니스테리오스역(Nuevos Ministerios)까지 <strong>한 정거장, 환승 없음</strong> → 도보 15분. 모두 약 35분 <a rel="noopener" target="_blank" href="https://www.rome2rio.com/s/Sol-Station-Madrid-Spain/Nuevos-Ministerios">열차</a></td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#7a2a8c;--f:#fff"><div class="lh"><span class="ln">C3·C4</span> 근교열차 · 차마르틴(Chamartín) 방면 · 1개 역</div><ol><li class="e"><b>솔</b><i>Sol</i></li><li class="e"><b>누에보스 미니스테리오스</b><i>Nuevos Ministerios</i></li></ol></div><div class="mn">열차표는 지하철 10회권과 따로 사세요(편도 약 1.70€(2,465원)). 내려서 카스테야나 대로(Paseo de la Castellana)를 따라 북쪽으로 도보 15분, 경기장은 오른쪽</div></div></td></tr>
+<tr>
+<td class="t">15:20</td>
+<td>경기장 앞에서 가족사진을 찍고 <strong>두 분씩 나뉘기</strong></td>
+<td></td>
+</tr>
+<tr>
+<td class="t">15:25–18:05</td>
+<td>⚽ <strong>축구 두 분:</strong> 입장 후 16:15부터 <strong>경기 관람</strong> (문은 경기 약 2시간 전부터) <a rel="noopener" target="_blank" href="https://radicalstorage.com/travel/bernabeu-stadium-guide/">출처</a><br><span class="why"><b>관광 목적</b> 레알 마드리드의 홈 경기를 현장 응원과 함께 직접 보기</span></td>
+<td></td>
+</tr>
+<tr>
+<td class="t">15:40</td>
+<td>🎄 <strong>관광 두 분:</strong> 카스테야나 대로(Paseo de la Castellana) 산책하며 마켓으로 이동</td>
+<td>도보 약 15분 (추정)</td>
+</tr>
+<tr>
+<td class="t">16:00–17:15</td>
+<td>🎄 <strong>관광 두 분:</strong> <strong>카스테야나 크리스마스 마켓(Mercado Navideño Castellana)</strong> · Raimundo Fernández Villaverde 65 · 무료, 12–22시 <a rel="noopener" target="_blank" href="https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-castellana/eventos/mercado-navideno-castellana">출처</a><br><span class="why"><b>관광 목적</b> 장식품과 구유 인형 가게를 구경하고 간식을 맛보며 스페인의 연말 분위기 즐기기</span></td>
+<td>도보</td>
+</tr>
+<tr class="rest">
+<td class="t">17:15–18:10</td>
+<td>🎄 <strong>관광 두 분:</strong> ☕ 바로 옆 엘 코르테 잉글레스 백화점(El Corte Inglés Castellana)에서 카페와 쇼핑 (1/3 영업시간 <span class="tag unk">미확인</span>)</td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">18:10</td>
+<td>⚽ <strong>축구 두 분:</strong> 경기장에서 마켓으로 걷기</td>
+<td>도보 15분. 경기장 앞 역은 공사로 폐쇄 <a rel="noopener" target="_blank" href="https://www.estrelladigital.es/espana/madrid/metro-reabrira-linea-10-entre-cuzco-nuevos-ministerios-11-enero/20261216064549455221.html">출처</a></td>
+</tr>
+<tr>
+<td class="t">18:25</td>
+<td>크리스마스 마켓 입구에서 <strong>네 분 합류</strong> → 누에보스 미니스테리오스역(Nuevos Ministerios)</td>
+<td>도보</td>
+</tr>
+<tr class="hasmap">
+<td class="t">19:30</td>
+<td>저녁</td>
+<td>지하철 L10 → L1, 약 25분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#0b3d91;--f:#fff"><div class="lh"><span class="ln">L10</span> 진파랑 · 푸에르타 델 수르(Puerta del Sur) 방면 · 3개 역</div><ol><li class="e"><b>누에보스 미니스테리오스</b><i>Nuevos Ministerios</i></li><li><b>그레고리오 마라뇬</b><i>Gregorio Marañón</i></li><li><b>알론소 마르티네스</b><i>Alonso Martínez</i></li><li class="e"><b>트리부날</b><i>Tribunal</i></li></ol></div><div class="xf">↓ 환승</div><div class="lg" style="--c:#1f8fc9;--f:#fff"><div class="lh"><span class="ln">L1</span> 하늘색 · 발데카로스(Valdecarros) 방면 · 4개 역</div><ol><li class="e"><b>트리부날</b><i>Tribunal</i></li><li><b>그란비아</b><i>Gran Vía</i></li><li><b>솔</b><i>Sol</i></li><li><b>티르소 데 몰리나</b><i>Tirso de Molina</i></li><li class="e"><b>안톤 마르틴</b><i>Antón Martín</i></li></ol></div><div class="mn">우에르타스 거리(Calle de las Huertas) 식당 기준</div></div></td></tr>
+<tr>
+<td class="t">21:30</td>
+<td>귀가</td>
+<td></td>
+</tr>
+</tbody></table></div><ul>
+<li><strong>합류:</strong> 경기 직후에는 붐벼서 전화가 잘 안 되고 나오는 데 시간이 걸릴 수 있습니다. 만날 입구를 헤어지기 전에 정하고, 먼저 온 두 분은 마켓이나 백화점 안에서 기다리세요. 마켓 식당은 23시까지 엽니다. <a rel="noopener" target="_blank" href="https://www.centroscomerciales.elcorteingles.es/centroscomerciales/es/eci/centros/centro-comercial-castellana/eventos/mercado-navideno-castellana">출처</a></li>
+<li><strong>관광 두 분:</strong> 백화점이 닫았으면 마켓 안 식당에서 쉬세요. 간식과 쇼핑 비용은 예산표에 없습니다. 소로야 미술관(Museo Sorolla)은 일요일 15시에 닫아 뺐습니다. <a rel="noopener" target="_blank" href="https://www.cultura.gob.es/msorolla/visita/horarios.html">출처</a></li>
+<li><strong>축구 두 분:</strong> 큰 배낭과 여행 가방은 반입할 수 없고 보관소도 없습니다. 1월 저녁 관중석은 추우니 목도리와 장갑을 챙기세요.</li>
+</ul></div><div id="d1-4" class="card"><div class="day-head"><span class="date">1/4 (월)</span><h3>프라도(Museo del Prado), 티센(Museo Thyssen-Bornemisza), 노을</h3><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="t">09:15</td>
+<td>아침</td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">10:00–12:00</td>
+<td><strong>프라도 미술관(Museo del Prado)</strong> (월요일도 10–20시) <a rel="noopener" target="_blank" href="https://www.esmadrid.com/informacion-turistica/museo-del-prado">출처</a><br><span class="why"><b>관광 목적</b> 벨라스케스, 고야, 보스의 대표작을 원작으로 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Museo_del_Prado">출처</a></span></td>
+<td>도보 약 7분</td>
+</tr>
+<tr>
+<td class="t">12:30</td>
+<td>점심</td>
+<td>도보 10분</td>
+</tr>
+<tr>
+<td class="t">14:00–15:15</td>
+<td><strong>티센 미술관(Museo Thyssen-Bornemisza)</strong> (월요일 12–16시 무료) <a rel="noopener" target="_blank" href="https://www.museothyssen.org/en/visit/fees">출처</a><br><span class="why"><b>관광 목적</b> 프라도에 적은 인상파와 20세기 그림 보기. 모네, 반 고흐, 피카소, 호퍼까지 미술사를 이어서 볼 수 있음 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Thyssen-Bornemisza_Museum">출처</a></span></td>
+<td>도보 5분</td>
+</tr>
+<tr class="rest">
+<td class="t">15:15–16:45</td>
+<td>☕ 호텔 휴식</td>
+<td>도보 3분</td>
+</tr>
+<tr class="hasmap">
+<td class="t">17:15</td>
+<td>데보드 신전(Templo de Debod) 앞 노을 (야외 무료, 해 질 녘 약 18시. 월요일은 내부 휴관) <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/templo-de-debod/">출처</a><br><span class="why"><b>관광 목적</b> 스페인에 선물로 온 기원전 2세기 이집트 신전을 배경으로 마드리드의 노을 보기 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Temple_of_Debod">출처</a></span></td>
+<td>지하철 L2 세비야역(Sevilla)에서 L3 환승 → 플라사 데 에스파냐역(Plaza de España), 약 20분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#cc1f1f;--f:#fff"><div class="lh"><span class="ln">L2</span> 빨강 · 콰트로 카미노스(Cuatro Caminos) 방면 · 1개 역</div><ol><li class="e"><b>세비야</b><i>Sevilla</i></li><li class="e"><b>솔</b><i>Sol</i></li></ol></div><div class="xf">↓ 환승</div><div class="lg" style="--c:#f2cf00;--f:#222"><div class="lh"><span class="ln">L3</span> 노랑 · 몽클로아(Moncloa) 방면 · 2개 역</div><ol><li class="e"><b>솔</b><i>Sol</i></li><li><b>카야오</b><i>Callao</i></li><li class="e"><b>플라사 데 에스파냐</b><i>Plaza de España</i></li></ol></div></div></td></tr>
+<tr>
+<td class="t">18:30</td>
+<td>그란비아(Gran Vía) 야경 산책<br><span class="why"><b>관광 목적</b> 마드리드의 대표 번화가에서 마지막 밤거리 즐기기</span></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t">20:00</td>
+<td>마지막 저녁 만찬: <strong>라 카바냐 아르헨티나(La Cabaña Argentina)</strong> 이베리코 구이 · Ventura de la Vega 10 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/en/three-kings-parade-madrid/">공식</a></td>
+<td>도보 약 15분 (추정). 식당에서 호텔까지는 도보 약 5분 (추정)</td>
+</tr>
+<tr>
+<td class="t">22:00</td>
+<td>(선택) 플라멩코<br><span class="why"><b>관광 목적</b> 스페인 전통 춤과 노래를 가까이에서 보기</span></td>
+<td></td>
+</tr>
+</tbody></table></div><p class="src">프라도(Museo del Prado)에서는 벨라스케스 「시녀들」, 고야 「1808년 5월 3일」, 보스 「쾌락의 정원」 위주로 보시면 2시간이면 됩니다.</p></div><div id="d1-5" class="card"><div class="day-head"><span class="date">1/5 (화)</span><h3>여유 있게 귀국</h3><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>시간</th>
+<th>일정</th>
+<th>이동</th>
+</tr>
+</thead>
+<tbody><tr>
+<td class="t">09:30</td>
+<td>늦은 아침</td>
+<td>도보</td>
+</tr>
+<tr class="hasmap">
+<td class="t">10:30</td>
+<td>살라망카 지구(Barrio de Salamanca) 또는 솔 광장(Puerta del Sol) 주변에서 짧은 쇼핑<br><span class="why"><b>관광 목적</b> 가족 선물 사기. 살라망카 지구는 세라노 거리(Calle de Serrano)의 고급 상점가, 솔 광장 주변은 기념품과 투론 <a rel="noopener" target="_blank" href="https://en.wikipedia.org/wiki/Salamanca_%28Madrid%29">출처</a></span></td>
+<td>지하철 약 10분</td>
+</tr><tr class="mapr"><td colspan="3"><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#cc1f1f;--f:#fff"><div class="lh"><span class="ln">L2</span> 빨강 · 라스 로사스(Las Rosas) 방면 · 4개 역</div><ol><li class="e"><b>세비야</b><i>Sevilla</i></li><li><b>방코 데 에스파냐</b><i>Banco de España</i></li><li><b>레티로</b><i>Retiro</i></li><li><b>프린시페 데 베르가라</b><i>Príncipe de Vergara</i></li><li class="e"><b>고야</b><i>Goya</i></li></ol></div><div class="mn">살라망카 지구(Barrio de Salamanca)로 갈 때</div></div></td></tr>
+<tr>
+<td class="t">12:00</td>
+<td>체크아웃, 짐 맡기기 (체크아웃 시각은 호텔 확인)</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">12:45</td>
+<td>점심</td>
+<td>도보</td>
+</tr>
+<tr class="rest">
+<td class="t">14:15</td>
+<td>문인 지구(Barrio de las Letras) 산책, ☕ 카페<br><span class="why"><b>관광 목적</b> 스페인 문학 황금기의 작가들이 살던 동네를 걸으며 여행 마무리하기 <a rel="noopener" target="_blank" href="https://www.esmadrid.com/en/madrid-neighbourhoods/barrio-letras">출처</a></span></td>
+<td>도보</td>
+</tr>
+<tr>
+<td class="t"><strong>16:15</strong></td>
+<td><strong>공항으로 출발</strong></td>
+<td>택시 <strong>고정 33€<span class="won">(47,850원)</span></strong>, 20–30분 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/aeropuerto-madrid-centro/">출처</a></td>
+</tr>
+<tr>
+<td class="t">17:00</td>
+<td>T1 도착. 세금 환급 키오스크(DIVA)는 1층 체크인 구역 <a rel="noopener" target="_blank" href="https://www.aena.es/es/adolfo-suarez-madrid-barajas/servicios-del-aeropuerto/categorias-y-terminales/devolucion-de-iva.html">출처</a></td>
+<td></td>
+</tr>
+<tr>
+<td class="t">21:25</td>
+<td>KE914 출발</td>
+<td></td>
+</tr>
+<tr>
+<td class="t">1/6 18:15</td>
+<td>인천 도착</td>
+<td></td>
+</tr>
+</tbody></table></div><ul>
+<li><strong>파일의 "화요일 미술관 휴관"은 레이나 소피아(Museo Reina Sofía)에만 해당합니다.</strong> 프라도(Museo del Prado)는 화요일에도 10–20시로 엽니다. 티센(Museo Thyssen-Bornemisza)도 화요일에 엽니다.</li>
+<li>짐이 큰 가방 4개라면 일반 택시 한 대에 안 들어갈 수 있으니, 호텔에 대형 택시를 부탁하거나 두 대로 나눠 타세요.</li>
+</ul></div></section><section id="booking"><h2>2. 예약 체크리스트</h2><p>출발이 3일 남아서 일반적인 권장 시점과 지금 할 일을 함께 적었습니다.</p><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>우선</th>
+<th>항목</th>
+<th>보통 권장</th>
+<th>지금 할 일</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>송년 저녁 식당</strong></td>
+<td>몇 주 전</td>
+<td><strong>오늘</strong> 예약</td>
+<td>59–125€<span class="won">(85,550–181,250원)</span> (3장)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>사그라다 파밀리아(Sagrada Família)</strong> 12/29 16:00</td>
+<td>약 2개월 전 판매 시작 <a rel="noopener" target="_blank" href="https://sagradafamilia.org/en/faqs">출처</a></td>
+<td>바우처에서 포함 여부 확인 후 <strong>오늘</strong> 구매</td>
+<td>일반 26€<span class="won">(37,700원)</span>, 30세 미만 24€<span class="won">(34,800원)</span>. 탑 포함 36€<span class="won">(52,200원)</span>/34€<span class="won">(49,300원)</span> <a rel="noopener" target="_blank" href="https://thebarcelonawire.com/things-to-do/sagrada-familia-tickets/">출처</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>1/1 점심 식당</td>
+<td>1–2주 전</td>
+<td>오늘이나 내일 전화 또는 온라인</td>
+<td>식당별</td>
+</tr>
+<tr>
+<td>4</td>
+<td>구엘공원(Park Güell)</td>
+<td>시간제라 일찍</td>
+<td>투어에 포함됐는지 확인</td>
+<td>18€<span class="won">(26,100원)</span>, 온라인만 <a rel="noopener" target="_blank" href="https://www.catalunyainfo.com/en/guides/sagrada-familia-park-guell-casa-batllo-tickets/">출처</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>왕궁(Palacio Real) 1/3 10:00</td>
+<td>며칠 전</td>
+<td>출국 전</td>
+<td>18€<span class="won">(26,100원)</span> + 수수료 0.77€<span class="won">(1,117원)</span> <a rel="noopener" target="_blank" href="https://tickets.patrimonionacional.es/en/tickets/palacio-real-de-madrid?city=MAD">출처</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>프라도(Museo del Prado) 1/4 10:00</td>
+<td>며칠 전</td>
+<td>출국 전</td>
+<td>14€<span class="won">(20,300원)</span> <a rel="noopener" target="_blank" href="https://www.esmadrid.com/informacion-turistica/museo-del-prado">출처</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>까사 바트요(Casa Batlló)</td>
+<td>일찍 살수록 쌈</td>
+<td>투어가 외관만이면 선택</td>
+<td>29€<span class="won">(42,050원)</span>부터 <a rel="noopener" target="_blank" href="https://www.catalunyainfo.com/en/guides/sagrada-familia-park-guell-casa-batllo-tickets/">출처</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>1/4 20:00 라 카바냐 아르헨티나(La Cabaña Argentina)</strong></td>
+<td>인기가 많아 미리 <a rel="noopener" target="_blank" href="https://www.tripadvisor.com/Restaurant_Review-g187514-d796535-Reviews-La_Cabana_Argentina-Madrid.html">후기</a></td>
+<td>출국 전</td>
+<td><a rel="noopener" target="_blank" href="https://lacabanaargentina.myrestoo.net/en/reservar">온라인 예약</a> 또는 +34 913 69 72 02. 1인 약 40€<span class="won">(58,000원)</span> (추정)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>플라멩코 1/4</td>
+<td>며칠 전</td>
+<td>선택</td>
+<td>Corral de la Morería 공연만 75€<span class="won">(108,750원)</span>부터 <a rel="noopener" target="_blank" href="https://www.taquilla.com/entradas/corral-de-la-moreria">출처</a>. Cardamomo는 <a rel="noopener" target="_blank" href="https://www.civitatis.com/en/madrid/flamenco-show-cardamomo-tablao">예약 페이지</a>에서 확인(가격 <span class="tag unk">미확인</span>)</td>
+</tr>
+<tr>
+<td>완료</td>
+<td>AVE 1/1 10:08 → 13:25</td>
+<td></td>
+<td>승차권 QR 저장</td>
+<td>결제 완료</td>
+</tr>
+<tr>
+<td>완료</td>
+<td>축구 1/3</td>
+<td></td>
+<td>모바일 티켓과 이름 확인. 두 분만 보시니 네 장을 샀다면 남는 두 장의 환불·양도 가능 여부 확인</td>
+<td>결제 완료</td>
+</tr>
+</tbody></table></div><p>탑은 약 400계단을 걸어 내려오고, 어지럼증이나 심장 질환이 있으면 올라갈 수 없습니다. 부모님은 기본 입장권을 권합니다. <a rel="noopener" target="_blank" href="https://sagradafamilia.org/en/faqs">출처</a></p></section><section id="food"><h2>3. 식당</h2><p>아들 한 분이 토마토를 싫어하셔서 토마토가 들어가는 메뉴에 🍅를 달았습니다. 주문할 때 이렇게 보여 주세요.</p><div class="note">
+<p><strong>Sin tomate, por favor.</strong> (신 토마테, 포르 파보르) = 토마토 빼 주세요.
+<strong>¿Lleva tomate?</strong> (예바 토마테?) = 토마토가 들어가나요?</p>
+</div><p>흔한 🍅 메뉴는 판 콘 토마테(토마토 바른 빵), 가스파초, 살모레호입니다. 파에야와 미트볼(알본디가스)에도 토마토소스가 자주 들어갑니다.</p><p><strong>영업 표시:</strong> 12/31과 1/1 영업은 출처에서 확인한 곳만 "영업"으로 적었습니다. 나머지는 미확인이니 전화로 확인하세요. 식당 가격은 후기를 쓴 시점의 가격입니다.</p><h3 id="snack">추천 간식</h3><p>⭐는 도시마다 하나만 고른다면 추천하는 간식입니다. 가격은 후기나 기사에 나온 값이고(투론은 1개, 나머지는 1인분), 연말연시 영업은 따로 적은 곳 말고는 미확인입니다.</p><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>간식</th>
+<th>어디서</th>
+<th>가격</th>
+<th>언제 먹으면 좋은가</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="4">바르셀로나<br>(Barcelona)</td>
+<td>⭐ <strong>마스카포네 크루아상(Croissant de mascarpone)</strong></td>
+<td>Hofmann · Flassaders 44 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/poi-pastisseria-hofmann-17188551/">후기</a></td>
+<td>4€<span class="won">(5,800원)</span></td>
+<td>12/31 14:45 보른 지구(El Born)</td>
+</tr>
+<tr>
+
+<td>생크림 핫초코(Suizo)</td>
+<td>La Pallaresa · Petritxol 11 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/best-breakfast-barcelona">출처</a></td>
+<td>4€<span class="won">(5,800원)</span> 미만</td>
+<td>12/31 12:15 페트리촐 거리(Carrer de Petritxol)</td>
+</tr>
+<tr>
+
+<td>젤라토(Gelato)</td>
+<td>DelaCrem · Enric Granados 15 <a rel="noopener" target="_blank" href="https://www.trvlogue.com/en/barcelona-gelato-review">후기</a></td>
+<td>중간 컵 3.90€<span class="won">(5,655원)</span></td>
+<td>12/29 21:30 야경 산책</td>
+</tr>
+<tr>
+
+<td>크레마 카탈라나(Crema catalana), 겉을 태운 커스터드</td>
+<td>Can Culleretes · Quintana 5 <a rel="noopener" target="_blank" href="https://appetece.app/restaurant/can-culleretes/">출처</a></td>
+<td><span class="tag unk">미확인</span></td>
+<td>12/31 점심 후식</td>
+</tr>
+<tr>
+<td rowspan="3">마드리드<br>(Madrid)</td>
+<td>⭐ <strong>추로스와 초콜릿(Churros con chocolate)</strong></td>
+<td>San Ginés · Pasadizo de San Ginés 5 · 24시간, 1/1 영업 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>4.50€<span class="won">(6,525원)</span></td>
+<td>1/1 21:00</td>
+</tr>
+<tr>
+
+<td>오징어 튀김 샌드위치(Bocadillo de calamares)</td>
+<td>La Campana · Botoneras 6 (현금만) <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/bocadillo-de-calamares-madrid/">출처</a></td>
+<td>약 4.50€<span class="won">(6,525원)</span></td>
+<td>1/3 점심, 마요르 광장(Plaza Mayor)</td>
+</tr>
+<tr>
+
+<td>피스타치오 치즈케이크</td>
+<td>Caracola · Santa Isabel 5 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>7€<span class="won">(10,150원)</span></td>
+<td>1/4 점심 뒤나 휴식 시간</td>
+</tr>
+<tr>
+<td rowspan="2">연말연시 한정</td>
+<td><strong>로스콘 데 레예스(Roscón de Reyes)</strong>, 1/6 동방박사의 날에 먹는 고리 모양 빵</td>
+<td>1인용은 Rodilla(가까운 지점 <span class="tag unk">미확인</span>), 큰 것은 La Mallorquina 솔(Sol) 매장 <a rel="noopener" target="_blank" href="https://www.elespanol.com/madrid/ocio/20261218/roscon-reyes-desafia-gravedad-dabiz-munoz-jamon-novedades-madrid-euros/1003744491127_0.html">가격</a> · <a rel="noopener" target="_blank" href="https://pastelerialamallorquina.es/roscon-de-reyes/">매장</a></td>
+<td>1인용 3.95€<span class="won">(5,728원)</span>부터, 크림 든 것 5.15€<span class="won">(7,468원)</span>부터. La Mallorquina는 10–75€<span class="won">(14,500–108,750원)</span></td>
+<td>1/4 또는 1/5 오전</td>
+</tr>
+<tr>
+
+<td><strong>투론(Turrón)</strong>, 아몬드와 꿀로 만든 과자</td>
+<td>Casa Mira · Carrera de San Jerónimo 30 · 월–토 10–14시, 17–20시 <a rel="noopener" target="_blank" href="https://www.esmadrid.com/en/shopping/casa-mira">영업시간</a> · <a rel="noopener" target="_blank" href="https://madridurbana.net/en/blog/turron-madrid-where-to-buy">가격</a></td>
+<td>18€<span class="won">(26,100원)</span>부터</td>
+<td>1/5 오전 쇼핑 때, 선물용</td>
+</tr>
+</tbody></table></div><ul>
+<li><strong>투론 고르기:</strong> 알리칸테(Alicante)는 아몬드가 통째로 든 딱딱한 것이고, 히호나(Jijona)는 아몬드를 갈아 만든 부드러운 것입니다. <a rel="noopener" target="_blank" href="https://madridurbana.net/en/blog/turron-madrid-where-to-buy">출처</a></li>
+<li><strong>토마토:</strong> 표에 있는 간식은 보통 토마토가 들어가지 않습니다. 다만 오징어 튀김 샌드위치는 가게에 따라 소스나 토마토를 넣을 수 있으니 "신 토마테(Sin tomate)"라고 말하세요.</li>
+<li><strong>예산:</strong> 로스콘 4개와 투론 1개는 예산표에 없던 간식이라 약 34€<span class="won">(49,300원)</span>가 더 들고, 예비비 27€<span class="won">(39,150원)</span>를 약 6€<span class="won">(8,700원)</span> 넘습니다. 로스콘을 2개만 사서 나눠 드시면 약 26€<span class="won">(37,700원)</span>로 예비비 안에 들어옵니다. 12/31 핫초코와 1/4 치즈케이크는 나눠 드시면 간식 예산에 맞습니다.</li>
+</ul><div id="f12-28" class="card"><div class="day-head"><span class="date">12/28 (월)</span><h3>저녁</h3><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">저녁</td>
+<td><strong>La Mundana</strong> · Vallespir 93 · 20:00–23:30 <a rel="noopener" target="_blank" href="https://www.timeout.com/barcelona/restaurants/la-mundana">출처</a></td>
+<td>문어 구이, 소꼬리 번, 크로켓</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Bodega Montferry · Violant d'Hongria 105 <a rel="noopener" target="_blank" href="https://www.aparcandgo.com/en/p/eat-cheap-good-sants-station-barcelona">출처</a></td>
+<td>샌드위치, 크로켓, 미트볼 🍅</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Santa Burg · Vallespir 51 <a rel="noopener" target="_blank" href="https://www.aparcandgo.com/en/p/eat-cheap-good-sants-station-barcelona">출처</a></td>
+<td>수제 버거</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+</tbody></table></div></div><div id="f12-29" class="card"><div class="day-head"><span class="date">12/29 (화)</span><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">아침</td>
+<td>Forno Bomba · Vallespir 24 <a rel="noopener" target="_blank" href="https://www.aparcandgo.com/en/p/eat-cheap-good-sants-station-barcelona">출처</a></td>
+<td>시나몬 번, 포카치아</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Bar Gelida · Diputació 133 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/best-breakfast-barcelona">출처</a></td>
+<td>카탈루냐식 아침</td>
+<td>6€<span class="won">(8,700원)</span> 미만</td>
+</tr>
+<tr>
+
+<td>투어 전 숙소 근처 빵집</td>
+<td>크루아상, 커피</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Bardeni</strong> · València 454 <a rel="noopener" target="_blank" href="https://www.sagradafamiliatickets.info/best-restaurants-near-sagrada-familia-local-guide-2026">출처</a></td>
+<td>이베리코, 크로켓</td>
+<td>18–25€<span class="won">(26,100–36,250원)</span></td>
+</tr>
+<tr>
+
+<td>Restaurante Seoul (한식) · Consell de Cent 351 <a rel="noopener" target="_blank" href="https://www.sagradafamiliatickets.info/best-restaurants-near-sagrada-familia-local-guide-2026">출처</a></td>
+<td>비빔밥, 잡채</td>
+<td>평일 점심 14.50€<span class="won">(21,025원)</span></td>
+</tr>
+<tr>
+
+<td>La Llesca · Mallorca 거리 (현금만) <a rel="noopener" target="_blank" href="https://www.sagradafamiliatickets.info/best-restaurants-near-sagrada-familia-local-guide-2026">출처</a></td>
+<td>시골빵 샌드위치 🍅</td>
+<td>6–9€<span class="won">(8,700–13,050원)</span></td>
+</tr>
+<tr>
+<td rowspan="3">저녁</td>
+<td><strong>Ciutat Comtal</strong> · Rambla de Catalunya 18 · 평일 08:00–01:30 <a rel="noopener" target="_blank" href="https://www.timeout.com/barcelona/restaurants/ciudad-condal">위치</a> · <a rel="noopener" target="_blank" href="https://keyzard.cc/views/nb/OS0wMjUwMDBlZW1ta2tpaG1qa2Zsbw">네이버 후기 요약</a> · <a rel="noopener" target="_blank" href="https://www.myrealtrip.com/community/posts/26945">후기</a></td>
+<td>꿀대구 14.15€<span class="won">(20,518원)</span>, 맛조개</td>
+<td>약 25€<span class="won">(36,250원)</span> (2인 50€<span class="won">(72,500원)</span>)</td>
+</tr>
+<tr>
+
+<td>Vinitus · Consell de Cent 333 <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/vinitus-barcelona-tapas-review">후기</a> · <a rel="noopener" target="_blank" href="https://keyzard.cc/views/nb/LTA9PjE4KjNlZW1tbGpsbWdsbWpoaw">네이버 후기 요약</a></td>
+<td>꿀대구 13.45€<span class="won">(19,503원)</span>(🍅 확인), 문어 9.10€<span class="won">(13,195원)</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Cervecería Catalana · Mallorca 236 · 예약 불가 <a rel="noopener" target="_blank" href="https://gastroranking.es/r/cerveceria-catalana_51439/">가격</a> · <a rel="noopener" target="_blank" href="https://brunch.co.kr/@kid008/1427">브런치</a></td>
+<td>맛조개, 꿀대구</td>
+<td>20€<span class="won">(29,000원)</span> 미만</td>
+</tr>
+<tr>
+<td>디저트</td>
+<td><strong>DelaCrem</strong> · Enric Granados 15 <a rel="noopener" target="_blank" href="https://www.trvlogue.com/en/barcelona-gelato-review">후기</a></td>
+<td>젤라토</td>
+<td>중간 컵 3.90€<span class="won">(5,655원)</span></td>
+</tr>
+</tbody></table></div><p class="src">줄 피하기: Vinitus 후기에서는 14:30에 약 1시간, 17:30에 5분을 기다렸습니다. Ciutat Comtal은 18–19시에 가서 기다리지 않았다는 후기가 있습니다. 배가 고프면 저녁을 18:30으로 당기세요.</p></div><div id="f12-30" class="card"><div class="day-head"><span class="date">12/30 (수)</span><span class="city">몬세라트(Montserrat) · 시체스(Sitges)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>아침</td>
+<td>전날 산 빵과 과일 (07:20 출발)</td>
+<td></td>
+<td>약 5€<span class="won">(7,250원)</span> (추정)</td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Casa Hidalgo</strong> · 시체스(Sitges) Sant Pau 12 · 수 13–16시 <a rel="noopener" target="_blank" href="https://www.tripadvisor.co.uk/Restaurant_Review-g187502-d986686-Reviews-Casa_Hidalgo-Sitges_Catalonia.html">출처</a></td>
+<td>파에야 🍅, 맛조개, 새끼돼지</td>
+<td>점심 메뉴 20€<span class="won">(29,000원)</span></td>
+</tr>
+<tr>
+
+<td>Cal Pinxo · 시체스(Sitges) <a rel="noopener" target="_blank" href="https://www.tripadvisor.co.uk/Restaurant_Review-g187502-d4456707-Reviews-Cal_Pinxo-Sitges_Catalonia.html">출처</a></td>
+<td><span class="tag unk">미확인</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>El Tambucho · 시체스(Sitges) <a rel="noopener" target="_blank" href="https://www.tripadvisor.co.nz/Restaurant_Review-g187502-d2072825-Reviews-El_Tambucho-Sitges_Catalonia.html">출처</a></td>
+<td><span class="tag unk">미확인</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td rowspan="3">저녁</td>
+<td><strong>Asador El Bierzo</strong> · Mallorca 20 <a rel="noopener" target="_blank" href="https://www.thefork.es/restaurantes/barcelona-c41710/plaza-de-espana-a228/menus-fin-de-ano-ano-nuevo-t2603">출처</a></td>
+<td>고기 구이</td>
+<td>평균 25€<span class="won">(36,250원)</span></td>
+</tr>
+<tr>
+
+<td>Tapa Tapa · 아레나스(Arenas de Barcelona) <a rel="noopener" target="_blank" href="https://www.thefork.es/restaurantes/barcelona-c41710/plaza-de-espana-a228/menus-fin-de-ano-ano-nuevo-t2603">출처</a></td>
+<td>타파스</td>
+<td>평균 11€<span class="won">(15,950원)</span></td>
+</tr>
+<tr>
+
+<td>Fiorito · Rocafort 29 <a rel="noopener" target="_blank" href="https://www.thefork.es/restaurantes/barcelona-c41710/plaza-de-espana-a228/menus-fin-de-ano-ano-nuevo-t2603">출처</a></td>
+<td>아르헨티나식 고기</td>
+<td>평균 25€<span class="won">(36,250원)</span></td>
+</tr>
+</tbody></table></div></div><div id="f12-31" class="card"><div class="day-head"><span class="date">12/31 (목)</span><span class="city">바르셀로나(Barcelona)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+<th>12/31 영업</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">브런치</td>
+<td>Caravelle · Pintor Fortuny 31 · 매일 9:30–17:00 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/best-breakfast-barcelona">출처</a></td>
+<td>브런치</td>
+<td><span class="tag unk">미확인</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Faire Brunch · Girona 81 · 매일 9–17시 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/best-breakfast-barcelona">출처</a></td>
+<td>브런치</td>
+<td>15–25€<span class="won">(21,750–36,250원)</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>보케리아 시장(Mercat de la Boqueria) <a rel="noopener" target="_blank" href="https://barna.news/barcelona-christmas-new-year-opening-hours/">출처</a></td>
+<td>과일, 하몽</td>
+<td><span class="tag unk">미확인</span></td>
+<td><strong>영업</strong></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Can Culleretes</strong> · Quintana 5 · 목 13:00–15:30 <a rel="noopener" target="_blank" href="https://appetece.app/restaurant/can-culleretes/">출처</a></td>
+<td>카넬로니, 오징어, 크레마 카탈라나</td>
+<td>메뉴 21.50€<span class="won">(31,175원)</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>El Glop · Casp 21 <a rel="noopener" target="_blank" href="https://keyzard.cc/views/nb/PTAAMCw0ZWVtbWtrZmhvaGxobmc">네이버 후기 요약</a></td>
+<td>먹물 파에야, 칼솟, 이베리코</td>
+<td>약 32€<span class="won">(46,400원)</span> (2인 64.15€<span class="won">(93,018원)</span>)</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>7 Portes · Pg. Isabel II 14 · 13–24시 <a rel="noopener" target="_blank" href="https://7portes.com/en/restaurant-7-portes-menu/">메뉴</a></td>
+<td>먹물밥 24€<span class="won">(34,800원)</span>, 해물 파에야 29.80€<span class="won">(43,210원)</span> 🍅</td>
+<td>30–45€<span class="won">(43,500–65,250원)</span> (추정)</td>
+<td>저녁은 영업, 점심 <span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td rowspan="2">디저트</td>
+<td><strong>Hofmann</strong> · Flassaders 44 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/poi-pastisseria-hofmann-17188551/">후기</a></td>
+<td>마스카포네 크루아상 4€<span class="won">(5,800원)</span></td>
+<td>4–8€<span class="won">(5,800–11,600원)</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>La Pallaresa · Petritxol 11 <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/en/blog/best-breakfast-barcelona">출처</a></td>
+<td>생크림 핫초코</td>
+<td>4€<span class="won">(5,800원)</span> 미만</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+</tbody></table></div><p><strong>송년 저녁 후보</strong> (모두 12/31 저녁 영업)</p><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>순위</th>
+<th>식당</th>
+<th>1인 가격</th>
+<th>특징</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>추천</strong></td>
+<td><strong>La Alcoba</strong> · 고딕지구(Barri Gòtic) 지점 <a rel="noopener" target="_blank" href="https://femturisme.cat/es/noticias/donde-cenar-en-nochevieja-en-barcelona-en-2026-5-restaurantes-con-menu-cerrado-de-59-a-245-euros">출처</a></td>
+<td><strong>59€<span class="won">(85,550원)</span></strong> (4인 236€<span class="won">(342,200원)</span>)</td>
+<td>타파스 코스, 와인·카바·<strong>포도 포함</strong>. 정해진 도착 시간이 없어 식사 후 불꽃 쇼에 가기 좋습니다. 예약금 50%. 코카와 타르타르가 🍅라 예약할 때 교체 요청</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Brisa (Palau de Mar) 또는 Agua · 바르셀로네타(La Barceloneta) <a rel="noopener" target="_blank" href="https://unbuendiaenbarcelona.com/cenas-de-navidad/">출처</a></td>
+<td>120€<span class="won">(174,000원)</span> (4인 480€<span class="won">(696,000원)</span>)</td>
+<td>바닷가, 포도와 파티용품 포함. Brisa +34 937 68 74 82 / Agua +34 93 225 12 72</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Europa Café · Diagonal 469 <a rel="noopener" target="_blank" href="https://europacaferestaurant.com/en/new-years-eve-dinner-at-a-restaurant/">출처</a></td>
+<td>125€<span class="won">(181,250원)</span> (4인 500€<span class="won">(725,000원)</span>)</td>
+<td>하몽, 해산물, 소 안심. <strong>음료와 포도 포함</strong>, 자정 이후 DJ. 🍅 코카 빵. +34 932 15 31 41</td>
+</tr>
+<tr>
+<td>전통</td>
+<td>7 Portes <a rel="noopener" target="_blank" href="https://7portes.com/en/festive-season/">출처</a></td>
+<td>송년 메뉴 가격 <span class="tag unk">미확인</span></td>
+<td>피아노 연주, 포도, 12번 종 건배. +34 933 19 30 33</td>
+</tr>
+</tbody></table></div><p class="src">네 곳 모두 빈자리는 확인하지 못했고, La Alcoba는 전화번호도 찾지 못했으니 공식 사이트에서 예약하세요. 2번과 3번을 고르면 식비가 4인 약 35–38만원 늘어납니다.</p></div><div id="f1-1" class="card"><div class="day-head"><span class="date">1/1 (금)</span><span class="city">바르셀로나(Barcelona) → 마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+<th>1/1 영업</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>아침</td>
+<td>전날 산 빵과 과일</td>
+<td></td>
+<td>약 4€<span class="won">(5,800원)</span> (추정)</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Sagardi (Euskal Etxea)</strong> · 사르수엘라 극장(Teatro de la Zarzuela) 맞은편, 호텔 근처 <a rel="noopener" target="_blank" href="https://www.salir.com/restaurantes-abiertos-el-1-de-enero-en-madrid-art-1831.html">출처</a></td>
+<td>바스크식 숯불 고기, 핀초스</td>
+<td><span class="tag unk">미확인</span></td>
+<td>영업 목록에 있음</td>
+</tr>
+<tr>
+
+<td>Ginger · Plaza del Ángel 12 <a rel="noopener" target="_blank" href="https://www.salir.com/restaurantes-abiertos-el-1-de-enero-en-madrid-art-1831.html">출처</a></td>
+<td>새우 닭요리 9.70€<span class="won">(14,065원)</span>, 아귀 수켓 13.30€<span class="won">(19,285원)</span></td>
+<td>20–25€<span class="won">(29,000–36,250원)</span> (추정)</td>
+<td>영업 목록에 있음</td>
+</tr>
+<tr>
+
+<td>Casa Suecia 루프톱 <a rel="noopener" target="_blank" href="https://www.salir.com/restaurantes-abiertos-el-1-de-enero-en-madrid-art-1831.html">출처</a></td>
+<td>새해 브런치</td>
+<td>29€<span class="won">(42,050원)</span></td>
+<td>영업 목록에 있음</td>
+</tr>
+<tr>
+<td rowspan="3">저녁</td>
+<td><strong>Mesón del Champiñón</strong> · Cava de San Miguel 17 · 11시–, 휴무일 없음, 예약 불가 <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/meson-del-champinon-madrid-review">후기</a></td>
+<td>양송이 구이, 파드론 고추</td>
+<td>약 15€<span class="won">(21,750원)</span> (2인 31.8달러)</td>
+<td>휴무 없음으로 안내, 1/1은 <span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>La Negra Tomasa · 솔 광장(Puerta del Sol) 근처 <a rel="noopener" target="_blank" href="https://www.salir.com/restaurantes-abiertos-el-1-de-enero-en-madrid-art-1831.html">출처</a></td>
+<td>쿠바 요리, 라이브 음악</td>
+<td><span class="tag unk">미확인</span></td>
+<td>영업 목록에 있음</td>
+</tr>
+<tr>
+
+<td>Mercado de San Miguel · 매일 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/mercado-san-miguel-madrid/">출처</a></td>
+<td>타파스 여러 가지</td>
+<td>15–20€<span class="won">(21,750–29,000원)</span></td>
+<td>매일 영업, 1/1은 <span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td>디저트</td>
+<td><strong>San Ginés</strong> · Pasadizo de San Ginés 5 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스와 초콜릿</td>
+<td>4.50€<span class="won">(6,525원)</span> (2026 후기)</td>
+<td><strong>영업</strong> (365일)</td>
+</tr>
+</tbody></table></div><p class="src">"영업 목록"은 2025년 11월에 나온 기사입니다. 반드시 전화로 확인하세요.</p></div><div id="f1-2" class="card"><div class="day-head"><span class="date">1/2 (토)</span><span class="city">세고비아(Segovia) · 톨레도(Toledo)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">아침</td>
+<td>San Ginés (24시간) <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td>4.50€<span class="won">(6,525원)</span></td>
+</tr>
+<tr>
+
+<td>Chocolat · Santa María 30 · 07:30– <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Los Artesanos 1902 · San Martín 2 · 07:00– <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스와 초콜릿</td>
+<td>4–6€<span class="won">(5,800–8,700원)</span></td>
+</tr>
+<tr>
+<td>점심</td>
+<td>투어 식당 · 세고비아(Segovia) <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/segovia-toledo-madrid-day-trip">후기</a></td>
+<td>새끼돼지 통구이</td>
+<td><span class="tag unk">미확인</span> (포함 여부 확인)</td>
+</tr>
+<tr>
+<td rowspan="3">저녁</td>
+<td><strong>EMMA Cocina</strong> · Plaza de San Miguel 4 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>소 볼살 찜 16€<span class="won">(23,200원)</span>, 바삭한 시금치 11€<span class="won">(15,950원)</span></td>
+<td>20–25€<span class="won">(29,000–36,250원)</span> (추정)</td>
+</tr>
+<tr>
+
+<td>Mercado de San Miguel · 토 01시까지 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/mercado-san-miguel-madrid/">출처</a></td>
+<td>타파스</td>
+<td>15–20€<span class="won">(21,750–29,000원)</span></td>
+</tr>
+<tr>
+
+<td>La Mi Venta · 왕궁(Palacio Real) 근처 · 19–23시 <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/la-mi-venta-madrid-review">후기</a></td>
+<td>하몽 베요타, 해물 파에야 🍅</td>
+<td>약 45€<span class="won">(65,250원)</span> (2인 90€<span class="won">(130,500원)</span>)</td>
+</tr>
+</tbody></table></div></div><div id="f1-3" class="card"><div class="day-head"><span class="date">1/3 (일)</span><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">아침</td>
+<td>Valor · Postigo de San Martín 7 · 일 9시– <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스와 초콜릿</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Los Artesanos 1902 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td>4–6€<span class="won">(5,800–8,700원)</span></td>
+</tr>
+<tr>
+
+<td>Chocolat · Santa María 30 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>La Campana</strong> · Botoneras 6 (현금만) <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/bocadillo-de-calamares-madrid/">출처</a></td>
+<td>오징어 튀김 샌드위치</td>
+<td>약 4.50€<span class="won">(6,525원)</span></td>
+</tr>
+<tr>
+
+<td>La Ideal · Botoneras 4 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/bocadillo-de-calamares-madrid/">출처</a></td>
+<td>오징어 튀김 샌드위치</td>
+<td>약 4€<span class="won">(5,800원)</span></td>
+</tr>
+<tr>
+
+<td>Pez Tortilla <a rel="noopener" target="_blank" href="https://www.tripstore.kr/blog/%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%A7%9B%EC%A7%91-%ED%94%84%EB%9D%BC%EB%8F%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%99%95%EA%B6%81-%EB%A1%9C%EC%BB%AC-%ED%83%80%ED%8C%8C%EC%8A%A4">출처</a></td>
+<td>두툼한 감자 오믈렛</td>
+<td>7–10€<span class="won">(10,150–14,500원)</span></td>
+</tr>
+<tr>
+<td rowspan="3">저녁</td>
+<td><strong>Taberna El Sur</strong> · Huertas 24 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a> · <a rel="noopener" target="_blank" href="https://www.waug.com/ko/magazines/902">와그 추천</a></td>
+<td>오징어 6.9€<span class="won">(10,005원)</span>, 찢은 소고기 6.5€<span class="won">(9,425원)</span> 🍅</td>
+<td>15–20€<span class="won">(21,750–29,000원)</span> (추정)</td>
+</tr>
+<tr>
+
+<td>Vinitus Gran Vía · Gran Vía 4 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>꿀대구, 타파스</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Casa Lucio · Cava Baja 35 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>우에보스 로토스(달걀 감자튀김)</td>
+<td><span class="tag unk">미확인</span>. 예약 필수</td>
+</tr>
+</tbody></table></div></div><div id="f1-4" class="card"><div class="day-head"><span class="date">1/4 (월)</span><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">아침</td>
+<td>Chocolat · Santa María 30 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Museo del Jamón <a rel="noopener" target="_blank" href="https://www.tripstore.kr/blog/%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%A7%9B%EC%A7%91-%ED%94%84%EB%9D%BC%EB%8F%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%99%95%EA%B6%81-%EB%A1%9C%EC%BB%AC-%ED%83%80%ED%8C%8C%EC%8A%A4">출처</a></td>
+<td>하몽 샌드위치</td>
+<td>3–5€<span class="won">(4,350–7,250원)</span></td>
+</tr>
+<tr>
+
+<td>San Ginés <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td>4.50€<span class="won">(6,525원)</span></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Terramundi</strong> · Lope de Vega 32 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>가리비, 문어. 평일 점심 코스</td>
+<td>14.90€<span class="won">(21,605원)</span></td>
+</tr>
+<tr>
+
+<td>Orio <a rel="noopener" target="_blank" href="https://www.tripstore.kr/blog/%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%A7%9B%EC%A7%91-%ED%94%84%EB%9D%BC%EB%8F%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%99%95%EA%B6%81-%EB%A1%9C%EC%BB%AC-%ED%83%80%ED%8C%8C%EC%8A%A4">출처</a></td>
+<td>바스크 핀초스</td>
+<td>10–15€<span class="won">(14,500–21,750원)</span></td>
+</tr>
+<tr>
+
+<td>El Brillante · 아토차역(Puerta de Atocha) 앞 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/bocadillo-de-calamares-madrid/">출처</a></td>
+<td>오징어 샌드위치</td>
+<td>3.50–7€<span class="won">(5,075–10,150원)</span></td>
+</tr>
+<tr>
+<td rowspan="4">저녁</td>
+<td><strong>라 카바냐 아르헨티나(La Cabaña Argentina)</strong> · Ventura de la Vega 10 · 매일 13:30–23:30 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/en/three-kings-parade-madrid/">공식</a></td>
+<td>이베리코 플루마(Pluma ibérica) 구이 32.50€<span class="won">(47,125원)</span>, 앙구스 소고기 300g 27.50€<span class="won">(39,875원)</span>부터 <a rel="noopener" target="_blank" href="https://lacabanaargentina.es/en/menu">메뉴</a></td>
+<td>약 40€<span class="won">(58,000원)</span> (추정)</td>
+</tr>
+<tr>
+
+<td>Botín · Cuchilleros 17 · 13:00–23:30 <a rel="noopener" target="_blank" href="https://www.nomadotravel.app/es/attractions/sobrino-de-botin">출처</a></td>
+<td>새끼돼지, 양고기 통구이</td>
+<td>40–60€<span class="won">(58,000–87,000원)</span></td>
+</tr>
+<tr>
+
+<td>Casa Alberto · 문인 지구(Barrio de las Letras) <a rel="noopener" target="_blank" href="https://www.esmadrid.com/restaurantes/casa-alberto">출처</a></td>
+<td><span class="tag unk">미확인</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>La Mi Venta <a rel="noopener" target="_blank" href="https://www.trvlogue.com/ko/la-mi-venta-madrid-review">후기</a></td>
+<td>하몽, 파에야 🍅</td>
+<td>약 45€<span class="won">(65,250원)</span></td>
+</tr>
+<tr>
+<td>디저트</td>
+<td><strong>Caracola</strong> · Santa Isabel 5 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>피스타치오 치즈케이크</td>
+<td>7€<span class="won">(10,150원)</span></td>
+</tr>
+</tbody></table></div><p class="src"><strong>라 카바냐 아르헨티나 주문 예 (4인 약 160€<span class="won">(232,000원)</span>, 추정):</strong> 이베리코 플루마 2개 65€<span class="won">(94,250원)</span>, 소고기 2개 55€<span class="won">(79,750원)</span>, 감자튀김 2개 13.80€<span class="won">(20,010원)</span>에 빵과 음료를 더한 금액입니다. 이베리코 구이는 메뉴판에 Iberian pork pluma(Pluma ibérica)로 나옵니다. 아르헨티나식 소고기 구이가 중심인 식당이라 이베리코 구이는 이 한 가지입니다. 빵값 2.70€<span class="won">(3,915원)</span>는 거절하면 받지 않습니다. 아보카도 구이는 피코 데 가요 소스에 보통 토마토가 들어가니 🍅 피하세요. <a rel="noopener" target="_blank" href="https://lacabanaargentina.es/en/menu">메뉴</a></p><p class="src">자리가 없으면 보틴으로 바꾸세요. 와인을 빼고 메인을 나눠 드시면 1인 40€<span class="won">(58,000원)</span> 안쪽으로 줄일 수 있습니다(추정).</p></div><div id="f1-5" class="card"><div class="day-head"><span class="date">1/5 (화)</span><span class="city">마드리드(Madrid)</span></div><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>식당</th>
+<th>인기 메뉴</th>
+<th>1인 가격</th>
+</tr>
+</thead>
+<tbody><tr>
+<td rowspan="3">브런치</td>
+<td>Chocolat · 화요일은 16시까지 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Valor · 8:00– <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/churros-chocolate-madrid/">출처</a></td>
+<td>추로스와 초콜릿</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+
+<td>Museo del Jamón <a rel="noopener" target="_blank" href="https://www.tripstore.kr/blog/%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%A7%9B%EC%A7%91-%ED%94%84%EB%9D%BC%EB%8F%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%99%95%EA%B6%81-%EB%A1%9C%EC%BB%AC-%ED%83%80%ED%8C%8C%EC%8A%A4">출처</a></td>
+<td>하몽 샌드위치</td>
+<td>3–5€<span class="won">(4,350–7,250원)</span></td>
+</tr>
+<tr>
+<td rowspan="3">점심</td>
+<td><strong>Terramundi</strong> <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>평일 점심 코스</td>
+<td>14.90€<span class="won">(21,605원)</span></td>
+</tr>
+<tr>
+
+<td>Orio <a rel="noopener" target="_blank" href="https://www.tripstore.kr/blog/%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%A7%9B%EC%A7%91-%ED%94%84%EB%9D%BC%EB%8F%84-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%99%95%EA%B6%81-%EB%A1%9C%EC%BB%AC-%ED%83%80%ED%8C%8C%EC%8A%A4">출처</a></td>
+<td>핀초스</td>
+<td>10–15€<span class="won">(14,500–21,750원)</span></td>
+</tr>
+<tr>
+
+<td>Casa Labra · Tetuán 12 <a rel="noopener" target="_blank" href="https://kr.trip.com/moments/theme/destination-madrid-378-restaurants-993134/">후기</a></td>
+<td>대구 튀김</td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr>
+<td>저녁</td>
+<td>공항 T1에서 간단히</td>
+<td></td>
+<td>약 6€<span class="won">(8,700원)</span> (추정)</td>
+</tr>
+</tbody></table></div><p class="src">El Brillante는 화요일, La Campana는 월요일에 쉽니다. <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/bocadillo-de-calamares-madrid/">출처</a></p></div></section><section id="budget"><h2>4. 예산표</h2><div class="note"><p>원화는 모두 <strong>1€ = 1,450원</strong>으로 계산했습니다. 참고로 2026-12-24 매매기준율은 1,428.39원입니다. <a rel="noopener" target="_blank" href="https://statnorth.kr/exchange-rates">출처</a> 300만원은 약 2,069€입니다. 말씀하신 대로 <strong>식비와 교통비 중심</strong>으로 계산했습니다.</p></div><h3>식비 (4인, 추정)</h3><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>아침</th>
+<th>점심</th>
+<th>간식·디저트</th>
+<th>저녁</th>
+<th>1인</th>
+<th>4인</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12/28</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>20€<span class="won">(29,000원)</span></td>
+<td>20€<span class="won">(29,000원)</span></td>
+<td>80€<span class="won">(116,000원)</span></td>
+</tr>
+<tr>
+<td>12/29</td>
+<td>6€<span class="won">(8,700원)</span></td>
+<td>18€<span class="won">(26,100원)</span></td>
+<td>4€<span class="won">(5,800원)</span></td>
+<td>25€<span class="won">(36,250원)</span></td>
+<td>53€<span class="won">(76,850원)</span></td>
+<td>212€<span class="won">(307,400원)</span></td>
+</tr>
+<tr>
+<td>12/30</td>
+<td>5€<span class="won">(7,250원)</span></td>
+<td>18€<span class="won">(26,100원)</span></td>
+<td>3€<span class="won">(4,350원)</span></td>
+<td>20€<span class="won">(29,000원)</span></td>
+<td>46€<span class="won">(66,700원)</span></td>
+<td>184€<span class="won">(266,800원)</span></td>
+</tr>
+<tr>
+<td>12/31</td>
+<td>8€<span class="won">(11,600원)</span></td>
+<td>22€<span class="won">(31,900원)</span></td>
+<td>7€<span class="won">(10,150원)</span></td>
+<td>59€<span class="won">(85,550원)</span></td>
+<td>96€<span class="won">(139,200원)</span></td>
+<td>384€<span class="won">(556,800원)</span></td>
+</tr>
+<tr>
+<td>1/1</td>
+<td>4€<span class="won">(5,800원)</span></td>
+<td>22€<span class="won">(31,900원)</span></td>
+<td>5€<span class="won">(7,250원)</span></td>
+<td>20€<span class="won">(29,000원)</span></td>
+<td>51€<span class="won">(73,950원)</span></td>
+<td>204€<span class="won">(295,800원)</span></td>
+</tr>
+<tr>
+<td>1/2</td>
+<td>5€<span class="won">(7,250원)</span></td>
+<td>20€<span class="won">(29,000원)</span></td>
+<td>-</td>
+<td>18€<span class="won">(26,100원)</span></td>
+<td>43€<span class="won">(62,350원)</span></td>
+<td>172€<span class="won">(249,400원)</span></td>
+</tr>
+<tr>
+<td>1/3</td>
+<td>6€<span class="won">(8,700원)</span></td>
+<td>13€<span class="won">(18,850원)</span></td>
+<td>3€<span class="won">(4,350원)</span></td>
+<td>25€<span class="won">(36,250원)</span></td>
+<td>47€<span class="won">(68,150원)</span></td>
+<td>188€<span class="won">(272,600원)</span></td>
+</tr>
+<tr>
+<td>1/4</td>
+<td>6€<span class="won">(8,700원)</span></td>
+<td>16€<span class="won">(23,200원)</span></td>
+<td>4€<span class="won">(5,800원)</span></td>
+<td>40€<span class="won">(58,000원)</span></td>
+<td>66€<span class="won">(95,700원)</span></td>
+<td>264€<span class="won">(382,800원)</span></td>
+</tr>
+<tr>
+<td>1/5</td>
+<td>8€<span class="won">(11,600원)</span></td>
+<td>16€<span class="won">(23,200원)</span></td>
+<td>-</td>
+<td>6€<span class="won">(8,700원)</span></td>
+<td>30€<span class="won">(43,500원)</span></td>
+<td>120€<span class="won">(174,000원)</span></td>
+</tr>
+<tr class="total">
+<td><strong>합계</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>452€<span class="won">(655,400원)</span></strong></td>
+<td><strong>1,808€<span class="won">(2,621,600원)</span></strong></td>
+</tr>
+</tbody></table></div><p>12/31은 송년 저녁 59€<span class="won">(85,550원)</span>와 포도값 약 2€<span class="won">(2,900원)</span>를 넣은 금액입니다.</p><h3>교통비 (4인)</h3><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>계산</th>
+<th>금액</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>바르셀로나 T-familiar(8회권, 함께 사용) 6장</td>
+<td>11.50€<span class="won">(16,675원)</span> × 6 <a rel="noopener" target="_blank" href="https://www.tmb.cat/en/tarifas">출처</a></td>
+<td>69.00€<span class="won">(100,050원)</span></td>
+</tr>
+<tr>
+<td>마드리드 10회권 4장</td>
+<td>7.30€<span class="won">(10,585원)</span> × 4 <a rel="noopener" target="_blank" href="https://www.vozpopuli.com/economia/transporte/asi-quedan-los-precios-del-abono-y-transporte-publico-en-madrid-en-2027.html">출처</a></td>
+<td>29.20€<span class="won">(42,340원)</span></td>
+</tr>
+<tr>
+<td>마드리드 교통카드 발급</td>
+<td>추정</td>
+<td>2.50€<span class="won">(3,625원)</span></td>
+</tr>
+<tr>
+<td>아토차역(Puerta de Atocha) → 호텔 택시 2대</td>
+<td>추정</td>
+<td>30.00€<span class="won">(43,500원)</span></td>
+</tr>
+<tr>
+<td>호텔 → 공항 택시 2대</td>
+<td>고정 33€<span class="won">(47,850원)</span> × 2 <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/aeropuerto-madrid-centro/">출처</a></td>
+<td>66.00€<span class="won">(95,700원)</span></td>
+</tr>
+<tr>
+<td>솔역(Sol) → 누에보스 미니스테리오스역(Nuevos Ministerios) 근교열차 (1/3)</td>
+<td>약 1.70€<span class="won">(2,465원)</span> × 4 <a rel="noopener" target="_blank" href="https://www.esmadrid.com/en/madrid-cercanias-train">출처</a></td>
+<td>6.80€<span class="won">(9,860원)</span></td>
+</tr>
+<tr>
+<td>시내 택시 예비</td>
+<td>추정</td>
+<td>30.00€<span class="won">(43,500원)</span></td>
+</tr>
+<tr class="total">
+<td><strong>합계</strong></td>
+<td></td>
+<td><strong>233.50€<span class="won">(338,575원)</span></strong></td>
+</tr>
+</tbody></table></div><p>T-casual(10회권)은 한 사람만 쓸 수 있어 가족에게는 T-familiar가 맞습니다. 공항 지하철역(L9)에서는 쓸 수 없습니다. <a rel="noopener" target="_blank" href="https://www.tmb.cat/en/tarifas">출처</a></p><h3>합계</h3><div class="tablewrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>유로</th>
+<th>원화</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>숙소, 항공, AVE, 투어, 축구</td>
+<td>결제 완료</td>
+<td>-</td>
+</tr>
+<tr>
+<td>식비</td>
+<td>1,808€</td>
+<td>2,621,600원</td>
+</tr>
+<tr>
+<td>교통비</td>
+<td>233.50€</td>
+<td>338,575원</td>
+</tr>
+<tr>
+<td><strong>식비+교통비</strong></td>
+<td><strong>2,041.50€</strong></td>
+<td><strong>2,960,175원</strong></td>
+</tr>
+<tr class="total">
+<td><strong>300만원에서 남는 예비비</strong></td>
+<td><strong>약 27€</strong></td>
+<td><strong>39,825원</strong></td>
+</tr>
+<tr>
+<td>입장료 (사그라다 100€<span class="won">(145,000원)</span>, 왕궁(Palacio Real) 75€<span class="won">(108,750원)</span>, 프라도(Museo del Prado) 56€<span class="won">(81,200원)</span>)</td>
+<td>231€</td>
+<td>334,950원</td>
+</tr>
+<tr>
+<td>기타 (투어 현장 결제, 쇼핑, 유심)</td>
+<td><span class="tag unk">미확인</span></td>
+<td><span class="tag unk">미확인</span></td>
+</tr>
+<tr class="total">
+<td><strong>입장료까지 합계</strong></td>
+<td><strong>2,272.50€</strong></td>
+<td><strong>3,295,125원</strong></td>
+</tr>
+</tbody></table></div><div class="note warn"><p><strong>식비와 교통비는 300만원 안에 들어오지만, 남는 돈은 약 4만원뿐입니다.</strong> 입장료까지 여기서 내면 약 29.5만원 넘습니다. 투어에서 현장 결제하는 입장료가 있으면 더 늘어납니다. 비슷한 가우디 투어는 구엘공원(Park Güell) 입장료를 따로 받는 경우가 있었습니다(정가 18€<span class="won">(26,100원)</span>, 4인 72€<span class="won">(104,400원)</span>). 입장료용으로 40~50만원을 따로 준비하시길 권합니다.</p></div><div class="note ok"><p>줄이는 방법: 1/4 저녁을 라 카바냐 아르헨티나 대신 Orio나 Terramundi로 바꾸면 4인 약 100€<span class="won">(145,000원)</span>, 공항 택시를 대형 한 대로 타면 33€<span class="won">(47,850원)</span>를 아낍니다(추정).</p></div></section><section id="risk"><h2>5. 리스크와 대안</h2><div class="grid2"><div class="card"><b>항공 도착이 2시간 넘게 늦음</b><br>R2 Nord 기차는 24시쯤까지 다닙니다. 그 뒤에는 24시간 다니는 택시나 Aerobús(7.75€<span class="won">(11,238원)</span>, 에스파냐 광장(Plaça d'Espanya) 경유)를 타세요. <a rel="noopener" target="_blank" href="https://barcelonaurbana.com/ca/blog/com-anar-a-l-aeroport-des-de-barcelona-preus">출처</a> 저녁은 공항이나 산츠역(Barcelona Sants)에서 간단히 드세요.</div><div class="card"><b>수하물 지연</b><br>공항을 나오기 전에 항공사 창구에서 신고서(PIR)를 받으세요. 하루치 옷과 약은 기내 가방에 넣으세요.</div><div class="card"><b>12/28–31 비 (바르셀로나)</b><br>고딕지구(Barri Gòtic) 산책 대신 카탈라나 음악당(Palau de la Música Catalana) (9:00–15:30)과 산 파우 병원(Recinte Modernista de Sant Pau) (9:30–17:00)을 가세요. 통합권 33€<span class="won">(47,850원)</span>입니다. 12/31 단축 여부는 <span class="tag unk">미확인</span>입니다. <a rel="noopener" target="_blank" href="https://www.palaumusica.cat/en/visits/palau-sant-pau_1174310">출처</a></div><div class="card"><b>몬세라트(Montserrat) 투어 취소</b><br>같은 날 까사 바트요(Casa Batlló) (8:30–22:30)와 까사 밀라(Casa Milà) (12/26–1/3 09:00–20:30) 내부를 보세요. <a rel="noopener" target="_blank" href="https://www.catalunyainfo.com/en/guides/sagrada-familia-park-guell-casa-batllo-tickets/">바트요</a> · <a rel="noopener" target="_blank" href="https://www.lapedrera.com/en/practical-information/">밀라</a></div><div class="card"><b>1/3 비</b><br>왕궁(Palacio Real)은 실내라 그대로 가세요. 축구 두 분은 경기장에 우비를 가져가고, 관광 두 분은 산책을 빼고 백화점으로 가세요.</div><div class="card"><b>1/4 비</b><br>노을 대신 레이나 소피아(Museo Reina Sofía) 「게르니카」를 보세요. 월 10–19시 12€<span class="won">(17,400원)</span>, 19–21시 무료입니다. <a rel="noopener" target="_blank" href="https://museoreinasofia.es/en/visit/opening-times/">출처</a></div><div class="card"><b>사그라다 파밀리아(Sagrada Família) 매진</b><br>공식 앱을 아침저녁으로 확인하세요. 12/30 저녁은 시간이 안 맞으니 12/31 오전을 노리고, 안 되면 산 파우 병원(Recinte Modernista de Sant Pau)으로 바꾸세요.</div><div class="card"><b>송년 식당 예약 실패</b><br>12/31은 보케리아 시장(Mercat de la Boqueria)이 20:30까지 엽니다. 하몽, 치즈, 해산물, 카바, 포도를 사서 숙소에서 먹고 불꽃 쇼에 가세요. 4인 80€<span class="won">(116,000원)</span> 안팎입니다(추정).</div><div class="card"><b>1/1 식당이 문을 닫음</b><br>산 히네스(San Ginés) (24시간)와 아토차역(Puerta de Atocha) 안 식당, 호텔 식당 순서로 찾으세요.</div><div class="card"><b>AVE 지연이나 놓침</b><br>역의 Renfe 창구로 바로 가세요. 1/1은 도착 후 고정 일정이 없어 몇 시간 늦어도 괜찮습니다.</div><div class="card"><b>축구 시간 변경</b><br>하루 전에 레알 마드리드나 라리가 앱에서 다시 확인하세요.</div><div class="card wide"><b>1/5 도로 통제</b><br>14시쯤 통제가 먼저 시작되면 택시 대신 솔역(Sol)에서 근교열차 세르카니아스(Cercanías) C3·C4를 타고 누에보스 미니스테리오스역(Nuevos Ministerios)에서 L8로 갈아타세요. 공항까지 단일권에 3€<span class="won">(4,350원)</span> 추가 요금이 붙습니다. <a rel="noopener" target="_blank" href="https://lamaletainquieta.com/aeropuerto-madrid-centro/">출처</a><div class="mm" role="group" aria-label="노선도"><div class="lg" style="--c:#7a2a8c;--f:#fff"><div class="lh"><span class="ln">C3·C4</span> 근교열차 · 차마르틴(Chamartín) 방면 · 1개 역</div><ol><li class="e"><b>솔</b><i>Sol</i></li><li class="e"><b>누에보스 미니스테리오스</b><i>Nuevos Ministerios</i></li></ol></div><div class="xf">↓ 환승</div><div class="lg" style="--c:#e0669f;--f:#fff"><div class="lh"><span class="ln">L8</span> 분홍 · 공항(Aeropuerto T4) 방면 · 5개 역</div><ol><li class="e"><b>누에보스 미니스테리오스</b><i>Nuevos Ministerios</i></li><li><b>콜롬비아</b><i>Colombia</i></li><li><b>피나르 델 레이</b><i>Pinar del Rey</i></li><li><b>마르 데 크리스탈</b><i>Mar de Cristal</i></li><li><b>페리아 데 마드리드</b><i>Feria de Madrid</i></li><li class="e"><b>공항 T1-T2-T3</b><i>Aeropuerto T1-T2-T3</i></li></ol></div><div class="mn">솔역(Sol)까지 도보 약 10분</div></div></div><div class="card"><b>솔역(Sol) 임시 폐쇄</b><br>연말연시에는 사람이 몰리는 시간에 솔역이 닫힐 수 있습니다. <a rel="noopener" target="_blank" href="https://www.madridactual.es/noticias-regionales/transportes/metro-20-lineas-emt-refuerzan-servicio-navidad-20261222-8135449.html">출처</a> 근교열차도 솔역에 서지 않을 수 있습니다(12/21에는 17–20시). <a rel="noopener" target="_blank" href="https://gacetinmadrid.com/2026/12/21/cierre-estacion-sol-metro-cercanias-lunes-afectada/">출처</a> 그때는 그란비아역(Gran Vía)에서 L1을 타고 트리부날역(Tribunal)에서 L10으로 갈아타면 누에보스 미니스테리오스역(Nuevos Ministerios)에 갑니다. 1/4에는 L2를 갈아타지 말고 노비시아도역(Noviciado)까지 가면 플라사 데 에스파냐역(Plaza de España)과 이어집니다.</div><div class="card"><b>소매치기</b><br>람블라스(La Rambla), 지하철 L3, 송년 행사, 솔 광장(Puerta del Sol)이 특히 위험합니다. 여권 사본을 휴대폰에 두고 원본은 숙소에 보관하세요(AVE와 경기장은 원본 지참).</div><div class="card"><b>응급</b><br>유럽 공통 긴급 번호는 112입니다.</div></div><p>겨울 전망은 평년보다 따뜻할 가능성이 크지만 한파는 예측할 수 없다고 합니다. <a rel="noopener" target="_blank" href="https://elfolio.es/prevision-invierno-2026-2027-espana-aemet/">출처</a> 겹쳐 입는 옷과 접는 우산을 챙기세요.</p></section><section id="limit"><h2>6. 조사 한계</h2><ul>
+<li><strong>네이버 블로그는 직접 열지 못했습니다.</strong> 이 작업 환경에서 접속이 막혀 있습니다. 네이버 후기 3건은 다른 사이트의 요약으로 읽었습니다. 그 밖에는 여행 블로거 trvlogue, 브런치, 트립닷컴 여행자 후기를 참고했습니다.</li>
+<li>마이리얼트립 상품 페이지도 자동 접근이 막혀 있습니다.</li>
+<li>시체스(Sitges) 식당 두 곳, Casa Alberto, Cardamomo는 자세한 정보를 확인하지 못했습니다.</li>
+<li>식당 빈자리와 입장권 잔여분은 확인하지 못했습니다.</li>
+</ul></section></main>
+</body>
+</html>
